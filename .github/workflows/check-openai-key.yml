@@ -1,0 +1,30 @@
+
+name: Check OpenAI API Key
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check API authentication
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          STATUS=$(curl -sS \
+            -o response.txt \
+            -w "%{http_code}" \
+            https://api.openai.com/v1/models \
+            -H "Authorization: Bearer $OPENAI_API_KEY")
+
+          echo "HTTP STATUS: $STATUS"
+          echo "OPENAI RESPONSE:"
+          cat response.txt
+
+          if [ "$STATUS" = "200" ]; then
+            echo "API KEY VALID"
+          else
+            echo "API KEY CHECK FAILED"
+            exit 1
+          fi
