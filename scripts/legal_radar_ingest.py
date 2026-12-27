@@ -19,12 +19,21 @@ H = {
     "Authorization": f"Bearer {KEY}",
     "Content-Type": "application/json"
 }
-
 def db_get(table, params):
-    r = requests.get(f"{BASE}/rest/v1/{table}", headers=H,
-                     params=params, timeout=30)
+    r = requests.get(
+        f"{BASE}/rest/v1/{table}",
+        headers=H,
+        params=params,
+        timeout=30
+    )
+
+    if not r.ok:
+        print("SUPABASE ERROR:", r.status_code, r.text[:2000])
+
     r.raise_for_status()
     return r.json()
+
+    
 
 def db_insert(table, data):
     r = requests.post(
