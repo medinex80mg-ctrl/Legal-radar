@@ -1,0 +1,93 @@
+
+name: Legal Radar - EUR-Lex Preflight
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar requests
+        run: python -m pip install requests
+
+      - name: Comprobar configuración Supabase
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import requests
+
+          base = os.environ["SUPABASE_URL"].rstrip("/")
+          key = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
+
+          headers = {
+              "apikey": key,
+              "Authorization": f"Bearer {key}",
+              "Accept": "application/json"
+          }
+
+          def get(table, params):
+              r = requests.get(
+                  f"{base}/rest/v1/{table}",
+                  headers=headers,
+                  params=params,
+                  timeout=30
+              )
+              r.raise_for_status()
+              return r.json()
+
+          jurisdictions = get("jurisdictions", {
+              "select": "id,name,country_code",
+              "active": "eq.true"
+          })
+
+          sources = get("sources", {
+              "select": "id,name,url,jurisdiction_id",
+              "active": "eq.true"
+          })
+
+          eu = next((
+              x for x in jurisdictions
+              if (x.get("country_code") or "").upper() in ("EU", "UE")
+              or "unión europea" in (x.get("name") or "").lower()
+              or "european union" in (x.get("name") or "").lower()
+          ), None)
+
+          source = next((
+              x for x in sources
+              if "eur" in (x.get("name") or "").lower()
+              and "lex" in (x.get("name") or "").lower()
+          ), None)
+
+          print("JURISDICCIONES ACTIVAS:")
+          for x in jurisdictions:
+              print(x.get("name"), x.get("country_code"))
+
+          print("FUENTES ACTIVAS:")
+          for x in sources:
+              print(x.get("name"))
+
+          if not eu:
+              raise RuntimeError("No se encontró jurisdicción UE activa.")
+
+          if not source:
+              raise RuntimeError("No se encontró fuente EUR-Lex activa.")
+
+          if source.get("jurisdiction_id") and source["jurisdiction_id"] != eu["id"]:
+              raise RuntimeError("EUR-Lex no está asociada a la jurisdicción UE.")
+
+          print("UE:", eu["name"])
+          print("FUENTE:", source["name"])
+          print("PREFLIGHT SUPERADO")
+          PY
