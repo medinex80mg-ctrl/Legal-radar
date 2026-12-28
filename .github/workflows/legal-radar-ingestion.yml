@@ -3,6 +3,8 @@ name: Legal Radar - BOE Ingestion
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
 
 permissions:
   contents: read
@@ -30,6 +32,7 @@ jobs:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           MAX_ITEMS_PER_DAY: "30"
         run: python scripts/legal_radar_ingest.py
+
 
 
 
