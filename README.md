@@ -1,6 +1,6 @@
 # LEXFORUM
 
-LEXFORUM is a static, responsive legislative-monitoring application backed by a scheduled collector for official BOE and EUR-Lex metadata. Its catalog contains source links and explicit verification status; summaries describe metadata only and do not claim to be legal advice or full-text analysis.
+LEXFORUM is a static legislative-monitoring application backed by a scheduled collector for BOE and EUR-Lex metadata. Desktop Web and the five-tab mobile App use separate navigation and layouts over the same official catalogue. Records retain source links, official identifiers, incorporation/check timestamps, and explicit verification status; summaries describe metadata only and do not claim to be legal advice or full-text analysis.
 
 ## Run locally
 
@@ -14,17 +14,17 @@ Open `http://localhost:8000`. No paid AI, API key, or JavaScript package is requ
 
 ## Official catalogue
 
-Run `python scripts/collect_official_sources.py` to query the BOE Open Data API and the EU Publications Office CELLAR SPARQL endpoint. The collector updates `data/legislation.json`, validates required provenance fields, deduplicates by official identifier, detects new publications and metadata changes, records per-source failures, and keeps prior valid records when a source is unavailable. It exits unsuccessfully only when every source query fails. Run its offline tests with:
+Run `python scripts/collect_official_sources.py` to query the BOE Open Data API and the EU Publications Office CELLAR SPARQL endpoint. The collector updates `data/legislation.json`, validates required provenance fields and source hosts, retries transient HTTP/network errors, deduplicates by official identifier, detects new publications and metadata changes, records per-source attempts/results, and keeps prior valid records when a source is unavailable. The catalogue's `fetched_at` advances only after a fully successful run; `last_attempt_at` and per-source `last_success` distinguish attempts from successful updates. It exits unsuccessfully only when every source query fails. Run its offline tests with:
 
 ```sh
 python -m unittest discover -s tests -v
 ```
 
-GitHub Actions runs the collector daily and commits changes to the catalogue. The `Refresh official legislation catalogue` workflow needs `contents: write`, which is declared in the workflow. The existing Supabase ingestion workflow is separate and still requires `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` repository secrets.
+GitHub Actions runs the collector daily and commits changes to the catalogue; the Pages and catalogue workflows run the offline test suite before publishing or collecting. The `Refresh official legislation catalogue` workflow needs `contents: write`, which is declared in the workflow. The existing Supabase ingestion workflow is separate and still requires `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` repository secrets.
 
 ## GitHub Pages and PWA
 
-The Pages workflow publishes the repository root. App assets, catalog paths, manifest scope, and service-worker registration are relative, so they work from a project subpath as well as a domain root. Configure GitHub Pages to use GitHub Actions. The service worker caches the application shell and the last successfully fetched catalog. Installation and notifications depend on browser support and secure-context hosting; notification delivery is not configured.
+The Pages workflow publishes the repository root. App assets, catalog paths, manifest scope, and service-worker registration are relative, so they work from a project subpath as well as a domain root. Configure GitHub Pages to use GitHub Actions. The service worker caches the application shell and serves the last successful response when a later fetch fails. The mobile experience is a PWA, not a native Android APK. Browser installation and notifications depend on browser support and secure-context hosting; push delivery is not configured.
 
 ## Optional AI provider
 
@@ -36,4 +36,4 @@ Apply `supabase/migrations/202612280001_initial_schema.sql` to a Supabase projec
 
 ## Current boundaries
 
-BOE and EUR-Lex are the only collectors implemented. Other jurisdictions, regional gazettes, company profiles, synchronized alerts, subscriptions, production AI analysis, and native Android packaging are not implemented. Browser notifications are local and run only when the app loads or refreshes; background push delivery is not configured. Sector impact is reported as unavailable unless an official source supplies it. EUR-Lex metadata and official document links still require availability checks against the live endpoint; a successful workflow run should be reviewed in Actions before treating collection as operational.
+BOE and EUR-Lex are the only collectors implemented. Other jurisdictions, regional gazettes, company profiles, synchronized alerts, subscriptions, production AI analysis, and native Android packaging are not implemented. Browser notifications are local and run only when the app loads or refreshes; background push delivery is not configured. Sector impact is reported as unavailable unless an official source supplies it. Live BOE and CELLAR connectivity could not be verified in the current development environment; review the scheduled/manual Actions run before treating collection as operational. A native Android release additionally needs a Capacitor/native project, signing credentials, and Play distribution setup.

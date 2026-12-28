@@ -6,6 +6,7 @@ import json
 import logging
 import re
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -51,14 +52,24 @@ TRACKED_CHANGE_FIELDS = (
 LOG = logging.getLogger("lexforum.collector")
 
 
-def read_json_url(url, *, data=None, accept="application/json", timeout=45):
+def read_json_url(url, *, data=None, accept="application/json", timeout=45, retries=3):
     body = data
     headers = {"User-Agent": USER_AGENT, "Accept": accept}
     if body is not None:
         headers["Content-Type"] = "application/x-www-form-urlencoded"
     request = Request(url, data=body, headers=headers)
-    with urlopen(request, timeout=timeout) as response:
-        return json.loads(response.read().decode("utf-8"))
+    for attempt in range(retries):
+        try:
+            with urlopen(request, timeout=timeout) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except HTTPError as error:
+            if error.code not in (429, 500, 502, 503, 504) or attempt == retries - 1:
+                raise
+        except URLError:
+            if attempt == retries - 1:
+                raise
+        time.sleep(2 ** attempt)
+    raise RuntimeError(f"No se pudo consultar la fuente oficial: {url}")
 
 
 def as_list(value):
@@ -68,10 +79,15 @@ def as_list(value):
 
 
 def date_value(value):
+    text = str(value).strip()
     try:
-        return date.fromisoformat(str(value)[:10]).isoformat()
+        if re.fullmatch(r"\d{8}", text):
+            return datetime.strptime(text, "%Y%m%d").date().isoformat()
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", text):
+            return date.fromisoformat(text).isoformat()
     except (TypeError, ValueError):
-        return ""
+        pass
+    return ""
 
 
 def document_type_from_title(title):
@@ -103,6 +119,7 @@ def make_publication(
         "source": source["name"],
         "source_url": source_url,
         "sector": "No disponible",
+        "related_entity": "No disponible",
         "jurisdiction": source["jurisdiction"],
         "document_type": document_type or "No disponible",
         "summary": (
@@ -112,14 +129,32 @@ def make_publication(
         "verification_status": (
             "Metadatos oficiales verificados; texto íntegro no verificado"
         ),
+        "incorporated_at": datetime.now(timezone.utc).isoformat(),
+        "last_checked_at": datetime.now(timezone.utc).isoformat(),
     }
     if not all(isinstance(record[field], str) and record[field].strip() for field in REQUIRED_FIELDS):
         raise ValueError(f"Registro incompleto: {identifier}")
     if not date_value(record["publication_date"]):
         raise ValueError(f"Fecha de publicación no válida: {identifier}")
-    if not record["source_url"].startswith("https://"):
+    if not is_official_source_url(record["id"], record["source_url"]):
         raise ValueError(f"Enlace oficial no válido: {identifier}")
     return record
+
+
+def is_official_source_url(identifier, value):
+    try:
+        parsed_url = urlsplit(value)
+        host = parsed_url.hostname
+        port = parsed_url.port
+    except (TypeError, ValueError):
+        return False
+    if parsed_url.scheme != "https" or parsed_url.username or parsed_url.password or port not in (None, 443):
+        return False
+    if identifier.startswith("boe:"):
+        return host == "boe.es" or bool(host and host.endswith(".boe.es"))
+    if identifier.startswith("eurlex:"):
+        return host == "eur-lex.europa.eu"
+    return False
 
 
 def is_valid_publication(record):
@@ -131,15 +166,7 @@ def is_valid_publication(record):
     publication_date = record.get("publication_date")
     if not record.get("id") or not publication_date or date_value(publication_date) != publication_date:
         return False
-    parsed_url = urlsplit(record["source_url"])
-    if parsed_url.scheme != "https":
-        return False
-    host = parsed_url.hostname
-    if record["id"].startswith("boe:"):
-        return host == "boe.es" or bool(host and host.endswith(".boe.es"))
-    if record["id"].startswith("eurlex:"):
-        return host == "eur-lex.europa.eu"
-    return False
+    return is_official_source_url(record["id"], record["source_url"])
 
 
 def fetch_boe(days=3):
@@ -214,7 +241,10 @@ def fetch_eurlex(days=30, limit=100):
         accept="application/sparql-results+json",
         timeout=90,
     )
-    bindings = payload.get("results", {}).get("bindings", [])
+    results = payload.get("results") if isinstance(payload, dict) else None
+    bindings = results.get("bindings") if isinstance(results, dict) else None
+    if not isinstance(bindings, list):
+        raise ValueError("CELLAR devolvió una respuesta SPARQL sin resultados válidos")
     publications = {}
     for item in bindings:
         celex = item.get("celex", {}).get("value", "").strip()
@@ -264,16 +294,29 @@ def collect(output=DEFAULT_OUTPUT):
         changes = []
     sources = {source["id"]: source.copy() for source in catalog.get("sources", []) if source.get("id")}
     total_new = 0
+    total_received = 0
+    total_modified = 0
 
     for source_id, collector in collectors.items():
         previous_source = sources.get(source_id, {})
-        current = {**SOURCE_CONFIG[source_id], **previous_source, "id": source_id}
+        current = {
+            **SOURCE_CONFIG[source_id],
+            **previous_source,
+            "id": source_id,
+            "last_attempt_at": run_time,
+        }
         try:
             records = collector()
             valid_records = [record for record in records if is_valid_publication(record)]
+            total_received += len(records)
             rejected = len(records) - len(valid_records)
             for record in valid_records:
                 old_record = previous.get(record["id"])
+                record["incorporated_at"] = (
+                    old_record.get("incorporated_at")
+                    if old_record else record.get("incorporated_at", run_time)
+                )
+                record["last_checked_at"] = run_time
                 if old_record is None:
                     changes.insert(0, {
                         "id": f"{record['id']}:{run_time}",
@@ -292,6 +335,7 @@ def collect(output=DEFAULT_OUTPUT):
                         if old_record.get(field) != record.get(field)
                     ]
                     if changed_fields:
+                        total_modified += 1
                         changes.insert(0, {
                             "id": f"{record['id']}:{run_time}",
                             "publication_id": record["id"],
@@ -305,14 +349,27 @@ def collect(output=DEFAULT_OUTPUT):
                             "previous": {field: old_record.get(field) for field in changed_fields},
                         })
                 previous[record["id"]] = record
-            total_new += len(valid_records)
+                if old_record is None:
+                    total_new += 1
             if rejected:
                 message = f"{rejected} registro(s) descartado(s): faltan campos obligatorios o tienen formato no válido."
                 errors.append({"source": current["name"], "at": run_time, "message": message})
-                current.update({"status": "partial", "last_success": run_time, "last_error": message})
+                current.update({
+                    "status": "partial",
+                    "last_success": run_time,
+                    "last_error": message,
+                    "records_received": len(records),
+                    "records_valid": len(valid_records),
+                })
                 LOG.warning("%s", message)
             else:
-                current.update({"status": "success", "last_success": run_time, "last_error": None})
+                current.update({
+                    "status": "success",
+                    "last_success": run_time,
+                    "last_error": None,
+                    "records_received": len(records),
+                    "records_valid": len(valid_records),
+                })
             LOG.info("%s: %s registros oficiales validados", current["name"], len(valid_records))
         except Exception as error:  # Continue collecting from independent official sources.
             LOG.exception("Falló la consulta a %s", current["name"])
@@ -325,22 +382,30 @@ def collect(output=DEFAULT_OUTPUT):
         "started_at": run_time,
         "finished_at": datetime.now(timezone.utc).isoformat(),
         "status": "error" if len(errors) == len(collectors) else "partial" if errors else "success",
-        "records_received": total_new,
+        "records_received": total_received,
+        "records_added": total_new,
+        "records_modified": total_modified,
         "source_errors": len(errors),
+        "errors": errors,
     }
     catalog.update({
         "schema_version": 1,
-        "fetched_at": run_record["finished_at"],
+        "last_attempt_at": run_record["finished_at"],
         "publications": sorted(previous.values(), key=lambda item: (item["publication_date"], item["id"]), reverse=True),
         "sources": list(sources.values()),
         "errors": errors,
         "changes": changes[:500],
         "runs": ([run_record] + catalog.get("runs", []))[:30],
     })
+    if not errors:
+        catalog["fetched_at"] = run_record["finished_at"]
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = output.with_suffix(output.suffix + ".tmp")
-    temporary.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    temporary.replace(output)
+    try:
+        temporary.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        temporary.replace(output)
+    finally:
+        temporary.unlink(missing_ok=True)
     if len(errors) == len(collectors):
         return 1
     return 0

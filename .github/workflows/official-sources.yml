@@ -25,6 +25,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Run collector tests
+        run: python -m unittest discover -s tests -v
+
       - name: Query BOE and EUR-Lex
         id: collect
         continue-on-error: true
