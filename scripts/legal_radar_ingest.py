@@ -6,7 +6,10 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
-logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s %(levelname)s %(message)s"
+)
 
 BASE = os.environ["SUPABASE_URL"].rstrip("/")
 KEY = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
@@ -15,7 +18,13 @@ MAX_ITEMS = int(os.getenv("MAX_ITEMS_PER_DAY", "30"))
 HEADERS = {
     "apikey": KEY,
     "Authorization": f"Bearer {KEY}",
-    "Content-Type": "application/json"
+    "Content-Type": "application/json",
+    "Accept": "application/json"
+}
+
+BOE_HEADERS = {
+    "Accept": "application/json",
+    "User-Agent": "LegalRadar/1.0"
 }
 
 
@@ -33,7 +42,10 @@ def db_get(table, params):
 def db_insert(table, data):
     r = requests.post(
         f"{BASE}/rest/v1/{table}",
-        headers={**HEADERS, "Prefer": "return=representation"},
+        headers={
+            **HEADERS,
+            "Prefer": "return=representation"
+        },
         json=data,
         timeout=30
     )
@@ -70,26 +82,42 @@ def configuration():
     })
 
     spain = next(
-        (x for x in jurisdictions if x.get("country_code") == "ES"),
+        (
+            x for x in jurisdictions
+            if x.get("country_code") == "ES"
+        ),
         None
     )
 
     boe = next(
-        (x for x in sources if "boe" in x.get("name", "").lower()),
+        (
+            x for x in sources
+            if "boe" in x.get("name", "").lower()
+        ),
         None
     )
 
     if not spain or not boe:
-        raise RuntimeError("No se encuentra España o BOE en Supabase.")
+        raise RuntimeError(
+            "No se encuentra España o BOE en Supabase."
+        )
 
     return spain, boe
 
 
 def fetch_boe(day):
     date_string = day.strftime("%Y%m%d")
-    url = f"https://www.boe.es/datosabiertos/api/boe/sumario/{date_string}"
 
-    r = requests.get(url, timeout=45)
+    url = (
+        "https://www.boe.es/datosabiertos/api/"
+        f"boe/sumario/{date_string}"
+    )
+
+    r = requests.get(
+        url,
+        headers=BOE_HEADERS,
+        timeout=45
+    )
 
     if r.status_code == 404:
         return []
@@ -98,30 +126,52 @@ def fetch_boe(day):
     payload = r.json()
 
     if str(payload.get("status", {}).get("code")) != "200":
-        raise RuntimeError("Respuesta no válida del BOE.")
+        raise RuntimeError(
+            "Respuesta no válida del BOE."
+        )
 
-    sumario = payload.get("data", {}).get("sumario", {})
+    sumario = payload.get(
+        "data", {}
+    ).get("sumario", {})
+
     metadata = sumario.get("metadatos", {})
-    published = metadata.get("fecha_publicacion", date_string)
+    published = metadata.get(
+        "fecha_publicacion",
+        date_string
+    )
 
     publication_date = datetime.strptime(
-        published, "%Y%m%d"
+        published,
+        "%Y%m%d"
     ).date().isoformat()
 
     found = {}
 
     for diario in as_list(sumario.get("diario")):
-        for section in as_list(diario.get("seccion")):
+        for section in as_list(
+            diario.get("seccion")
+        ):
             section_name = section.get("nombre", "")
 
-            for department in as_list(section.get("departamento")):
-                department_name = department.get("nombre", "")
+            for department in as_list(
+                section.get("departamento")
+            ):
+                department_name = department.get(
+                    "nombre", ""
+                )
+
                 entries = []
 
-                for epigraph in as_list(department.get("epigrafe")):
-                    entries.extend(as_list(epigraph.get("item")))
+                for epigraph in as_list(
+                    department.get("epigrafe")
+                ):
+                    entries.extend(
+                        as_list(epigraph.get("item"))
+                    )
 
-                entries.extend(as_list(department.get("item")))
+                entries.extend(
+                    as_list(department.get("item"))
+                )
 
                 for item in entries:
                     external_id = item.get("identificador")
@@ -147,25 +197,33 @@ def fetch_boe(day):
 
 def classify(item):
     title = item["title"]
+
     content = (
-        title + " " +
-        item.get("section", "") + " " +
-        item.get("department", "")
+        title + " "
+        + item.get("section", "") + " "
+        + item.get("department", "")
     ).lower()
 
     if any(x in content for x in (
-        "deroga", "derogación", "queda sin efecto"
+        "deroga",
+        "derogación",
+        "queda sin efecto"
     )):
         update_type = "derogacion"
 
     elif any(x in content for x in (
-        "modifica", "modificación", "se modifica"
+        "modifica",
+        "modificación",
+        "se modifica"
     )):
         update_type = "modificacion"
 
     elif any(x in content for x in (
-        "ley ", "real decreto", "decreto",
-        "orden ", "resolución"
+        "ley ",
+        "real decreto",
+        "decreto",
+        "orden ",
+        "resolución"
     )):
         update_type = "nueva_norma"
 
@@ -175,18 +233,30 @@ def classify(item):
     sector = "General"
 
     sectors = [
-        (("tribut", "impuesto", "fiscal", "hacienda"),
-         "Fiscal y financiero"),
-        (("laboral", "trabajo", "empleo", "seguridad social"),
-         "Laboral y recursos humanos"),
-        (("sanidad", "sanitario", "medicamento", "salud"),
-         "Sanitario"),
-        (("medio ambiente", "ambiental", "residuo", "energía"),
-         "Medio ambiente y energía"),
-        (("protección de datos", "datos personales", "digital"),
-         "Digital y protección de datos"),
-        (("contratación", "contrato público", "subvención"),
-         "Contratación y sector público")
+        (
+            ("tribut", "impuesto", "fiscal", "hacienda"),
+            "Fiscal y financiero"
+        ),
+        (
+            ("laboral", "trabajo", "empleo", "seguridad social"),
+            "Laboral y recursos humanos"
+        ),
+        (
+            ("sanidad", "sanitario", "medicamento", "salud"),
+            "Sanitario"
+        ),
+        (
+            ("medio ambiente", "ambiental", "residuo", "energía"),
+            "Medio ambiente y energía"
+        ),
+        (
+            ("protección de datos", "datos personales", "digital"),
+            "Digital y protección de datos"
+        ),
+        (
+            ("contratación", "contrato público", "subvención"),
+            "Contratación y sector público"
+        )
     ]
 
     for keywords, label in sectors:
@@ -202,15 +272,17 @@ def classify(item):
         "update_type": update_type,
         "status": "publicado",
         "impact_level": "por_determinar",
-        "department": item.get("department") or "Por determinar",
+        "department": (
+            item.get("department") or "Por determinar"
+        ),
         "sector": sector,
         "explanation": (
             "Clasificación preliminar por palabras clave. "
             "El impacto jurídico debe comprobarse en el texto oficial."
         ),
         "recommended_action": (
-            "Consultar la publicación oficial, revisar su ámbito de "
-            "aplicación y verificar las fechas de entrada en vigor."
+            "Consultar la publicación oficial, revisar su ámbito "
+            "de aplicación y verificar las fechas de entrada en vigor."
         ),
         "priority": "medium",
         "due_date": None,
@@ -225,6 +297,7 @@ def exists(external_id):
         "external_id": f"eq.{external_id}",
         "limit": "1"
     })
+
     return bool(rows)
 
 
@@ -249,6 +322,12 @@ def process(item, jurisdiction, source):
     }
 
     inserted = db_insert("legal_updates", record)
+
+    if not inserted:
+        raise RuntimeError(
+            "Supabase no devolvió el registro insertado."
+        )
+
     legal_id = inserted[0]["id"]
 
     db_insert("impact_assessments", {
@@ -268,7 +347,9 @@ def main():
 
     run = db_insert("ingestion_runs", {
         "source_id": source["id"],
-        "started_at": datetime.now(timezone.utc).isoformat(),
+        "started_at": datetime.now(
+            timezone.utc
+        ).isoformat(),
         "status": "running",
         "items_found": 0,
         "items_created": 0
@@ -279,7 +360,11 @@ def main():
 
     try:
         for offset in range(3):
-            day = datetime.now(timezone.utc) - timedelta(days=offset)
+            day = (
+                datetime.now(timezone.utc)
+                - timedelta(days=offset)
+            )
+
             items = fetch_boe(day)
 
             found_count += len(items)
@@ -296,20 +381,28 @@ def main():
 
                 time.sleep(0.15)
 
-        db_update("ingestion_runs", {
-            "id": f"eq.{run['id']}"
-        }, {
-            "finished_at": datetime.now(timezone.utc).isoformat(),
-            "status": "success",
-            "items_found": found_count,
-            "items_created": created_count
-        })
+        db_update(
+            "ingestion_runs",
+            {"id": f"eq.{run['id']}"},
+            {
+                "finished_at": datetime.now(
+                    timezone.utc
+                ).isoformat(),
+                "status": "success",
+                "items_found": found_count,
+                "items_created": created_count
+            }
+        )
 
-        db_update("sources", {
-            "id": f"eq.{source['id']}"
-        }, {
-            "last_checked_at": datetime.now(timezone.utc).isoformat()
-        })
+        db_update(
+            "sources",
+            {"id": f"eq.{source['id']}"},
+            {
+                "last_checked_at": datetime.now(
+                    timezone.utc
+                ).isoformat()
+            }
+        )
 
         logging.info(
             "Finalizado. Encontrados: %s. Creados: %s",
@@ -320,20 +413,25 @@ def main():
     except Exception as error:
         logging.exception("Error en la ingesta")
 
-        db_update("ingestion_runs", {
-            "id": f"eq.{run['id']}"
-        }, {
-            "finished_at": datetime.now(timezone.utc).isoformat(),
-            "status": "error",
-            "items_found": found_count,
-            "items_created": created_count,
-            "error_message": str(error)[:2000]
-        })
+        db_update(
+            "ingestion_runs",
+            {"id": f"eq.{run['id']}"},
+            {
+                "finished_at": datetime.now(
+                    timezone.utc
+                ).isoformat(),
+                "status": "error",
+                "items_found": found_count,
+                "items_created": created_count,
+                "error_message": str(error)[:2000]
+            }
+        )
 
         raise
 
 
 if __name__ == "__main__":
     main()
+
 
         
