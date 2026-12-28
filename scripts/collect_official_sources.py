@@ -223,7 +223,7 @@ def fetch_eurlex(days=30, limit=100):
     SELECT DISTINCT ?work ?celex ?date ?title
     WHERE {{
       ?work cdm:resource_legal_id_celex ?celex ;
-            cdm:work_date_publication ?date .
+            cdm:work_date_document ?date .
       FILTER(?date >= "{cutoff}"^^xsd:date)
       OPTIONAL {{
         ?expression cdm:expression_belongs_to_work ?work ;
