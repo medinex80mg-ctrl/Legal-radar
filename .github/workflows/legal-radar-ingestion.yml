@@ -48,9 +48,7 @@ jobs:
                       print("CONTENT-TYPE:", response.headers.get("Content-Type"))
                       print("RESPUESTA:", response.text[:500].replace("\n", " "))
                       print("---")
-                  except Exception as error:
-                      print("ERROR:", str(error))
-          PY
+                  except Exception
 
 
 
