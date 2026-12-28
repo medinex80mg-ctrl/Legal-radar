@@ -1,0 +1,133 @@
+
+name: Legal Radar - EUR-Lex Real Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  eurlex-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: python -m pip install requests
+
+      - name: Consultar metadatos legislativos reales
+        run: |
+          python - <<'PY'
+          import requests
+          import logging
+          from requests.adapters import HTTPAdapter
+          from urllib3.util.retry import Retry
+
+          logging.basicConfig(
+              level=logging.INFO,
+              format="%(levelname)s %(message)s"
+          )
+
+          endpoint = "https://publications.europa.eu/webapi/rdf/sparql"
+
+          query = """
+          PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+          PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+          SELECT DISTINCT ?work ?celex ?date ?title
+          WHERE {
+            ?work cdm:resource_legal_id_celex
+              "32024R1689"^^xsd:string ;
+              cdm:work_date_document ?date .
+
+            OPTIONAL {
+              ?expression cdm:expression_belongs_to_work ?work ;
+                cdm:expression_uses_language
+                <http://publications.europa.eu/resource/authority/language/ENG> ;
+                cdm:expression_title ?title .
+            }
+
+            BIND("32024R1689" AS ?celex)
+          }
+          LIMIT 10
+          """
+
+          retry = Retry(
+              total=3,
+              connect=3,
+              read=2,
+              backoff_factor=2,
+              status_forcelist=[429, 500, 502, 503, 504],
+              allowed_methods=["POST"]
+          )
+
+          session = requests.Session()
+          session.mount(
+              "https://",
+              HTTPAdapter(max_retries=retry)
+          )
+
+          headers = {
+              "Accept": "application/sparql-results+json",
+              "User-Agent": "LegalRadar/1.0"
+          }
+
+          try:
+              response = session.post(
+                  endpoint,
+                  data={"query": query},
+                  headers=headers,
+                  timeout=(15, 60)
+              )
+          except requests.exceptions.ConnectionError as e:
+              logging.error("ERROR DE DNS O CONEXION: %s", e)
+              raise
+          except requests.exceptions.Timeout as e:
+              logging.error("TIMEOUT: %s", e)
+              raise
+
+          logging.info("HTTP: %s", response.status_code)
+          logging.info(
+              "CONTENT-TYPE: %s",
+              response.headers.get("Content-Type")
+          )
+
+          response.raise_for_status()
+
+          try:
+              payload = response.json()
+          except ValueError:
+              raise RuntimeError(
+                  "La respuesta HTTP no contiene JSON válido."
+              )
+
+          bindings = payload.get(
+              "results", {}
+          ).get("bindings", [])
+
+          if not bindings:
+              raise RuntimeError(
+                  "Consulta válida, pero sin metadatos para el CELEX probado."
+              )
+
+          for item in bindings:
+              celex = item.get("celex", {}).get("value")
+              date = item.get("date", {}).get("value")
+              title = item.get("title", {}).get("value", "Título no disponible")
+              work = item.get("work", {}).get("value")
+
+              logging.info("CELEX: %s", celex)
+              logging.info("FECHA: %s", date)
+              logging.info("TITULO: %s", title)
+              logging.info("URI: %s", work)
+
+          logging.info(
+              "PRUEBA SUPERADA: CELLAR devolvió metadatos legislativos."
+          )
+          PY
