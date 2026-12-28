@@ -38,5 +38,6 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           MAX_ITEMS_PER_DAY: "30"
-        run: python scripts/legal_radar_ingest.py
+        run: python -c "import runpy; runpy.run_path('scripts/legal_radar_ingest.py')['main']()"
+
 
