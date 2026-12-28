@@ -1,0 +1,39 @@
+# LEXFORUM
+
+LEXFORUM is a static, responsive legislative-monitoring application backed by a scheduled collector for official BOE and EUR-Lex metadata. Its catalog contains source links and explicit verification status; summaries describe metadata only and do not claim to be legal advice or full-text analysis.
+
+## Run locally
+
+Serve the repository root over HTTP so the service worker and catalog can load:
+
+```sh
+python -m http.server 8000
+```
+
+Open `http://localhost:8000`. No paid AI, API key, or JavaScript package is required. Favorites and sector preferences stay in local browser storage.
+
+## Official catalogue
+
+Run `python scripts/collect_official_sources.py` to query the BOE Open Data API and the EU Publications Office CELLAR SPARQL endpoint. The collector updates `data/legislation.json`, validates required provenance fields, deduplicates by official identifier, detects new publications and metadata changes, records per-source failures, and keeps prior valid records when a source is unavailable. It exits unsuccessfully only when every source query fails. Run its offline tests with:
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions runs the collector daily and commits changes to the catalogue. The `Refresh official legislation catalogue` workflow needs `contents: write`, which is declared in the workflow. The existing Supabase ingestion workflow is separate and still requires `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` repository secrets.
+
+## GitHub Pages and PWA
+
+The Pages workflow publishes the repository root. App assets, catalog paths, manifest scope, and service-worker registration are relative, so they work from a project subpath as well as a domain root. Configure GitHub Pages to use GitHub Actions. The service worker caches the application shell and the last successfully fetched catalog. Installation and notifications depend on browser support and secure-context hosting; notification delivery is not configured.
+
+## Optional AI provider
+
+`scripts/ai_provider.py` provides an optional server-side adapter for OpenAI-compatible chat APIs. It is disabled unless `AI_PROVIDER=openai-compatible` and `AI_API_URL`, `AI_API_KEY`, and `AI_MODEL` are configured in a trusted server environment. The static browser app never receives the API key, does not call the adapter, and works without AI. AI results are labeled automated and not legal advice; the provider must still be independently evaluated before production use.
+
+## Optional Supabase
+
+Apply `supabase/migrations/202612280001_initial_schema.sql` to a Supabase project before using the existing database ingestion workflow. It creates the data model, seeds Spain/BOE and EU/EUR-Lex, enables row-level security, and restricts personal records to their owner. Never expose the service-role key to the browser. The public static app does not currently use Supabase authentication or synchronization.
+
+## Current boundaries
+
+BOE and EUR-Lex are the only collectors implemented. Other jurisdictions, regional gazettes, company profiles, synchronized alerts, subscriptions, production AI analysis, and native Android packaging are not implemented. Browser notifications are local and run only when the app loads or refreshes; background push delivery is not configured. Sector impact is reported as unavailable unless an official source supplies it. EUR-Lex metadata and official document links still require availability checks against the live endpoint; a successful workflow run should be reviewed in Actions before treating collection as operational.

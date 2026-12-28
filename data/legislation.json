@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "fetched_at": null,
+  "publications": [],
+  "changes": [],
+  "sources": [
+    {
+      "id": "boe",
+      "name": "Boletín Oficial del Estado",
+      "jurisdiction": "España",
+      "url": "https://www.boe.es/datosabiertos/",
+      "status": "not_run",
+      "last_success": null
+    },
+    {
+      "id": "eurlex",
+      "name": "EUR-Lex / CELLAR",
+      "jurisdiction": "Unión Europea",
+      "url": "https://eur-lex.europa.eu/",
+      "status": "not_run",
+      "last_success": null
+    }
+  ],
+  "errors": [],
+  "runs": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "LEXFORUM — Inteligencia legislativa",
+  "short_name": "LEXFORUM",
+  "description": "Monitor legislativo basado en publicaciones oficiales verificables.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#14243d",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

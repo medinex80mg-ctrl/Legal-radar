@@ -1,5 +1,5 @@
 
-name: Publish LEGAL RADAR
+name: Publish LEXFORUM
 
 on:
   push:
