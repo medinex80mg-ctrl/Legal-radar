@@ -26,6 +26,10 @@ GitHub Actions runs the collector daily and commits changes to the catalogue; th
 
 The Pages workflow publishes the repository root. App assets, catalog paths, manifest scope, and service-worker registration are relative, so they work from a project subpath as well as a domain root. Configure GitHub Pages to use GitHub Actions. The service worker caches the application shell and serves the last successful response when a later fetch fails. The mobile experience is a PWA, not a native Android APK. Browser installation and notifications depend on browser support and secure-context hosting; push delivery is not configured.
 
+## Jurisprudencia española
+
+The Jurisprudencia module links directly to the official CENDOJ/Poder Judicial and Tribunal Constitucional search portals. These are outbound links: LEXFORUM does not scrape, cache, or claim to search or index court decisions. Users perform the query and review the source document on the official portal.
+
 ## Optional AI provider
 
 `scripts/ai_provider.py` provides an optional server-side adapter for OpenAI-compatible chat APIs. It is disabled unless `AI_PROVIDER=openai-compatible` and `AI_API_URL`, `AI_API_KEY`, and `AI_MODEL` are configured in a trusted server environment. The static browser app never receives the API key, does not call the adapter, and works without AI. AI results are labeled automated and not legal advice; the provider must still be independently evaluated before production use.
@@ -36,4 +40,4 @@ Apply `supabase/migrations/202612280001_initial_schema.sql` to a Supabase projec
 
 ## Current boundaries
 
-BOE and EUR-Lex are the only collectors implemented. Other jurisdictions, regional gazettes, company profiles, synchronized alerts, subscriptions, production AI analysis, and native Android packaging are not implemented. Browser notifications are local and run only when the app loads or refreshes; background push delivery is not configured. Sector impact is reported as unavailable unless an official source supplies it. Live BOE and CELLAR connectivity could not be verified in the current development environment; review the scheduled/manual Actions run before treating collection as operational. A native Android release additionally needs a Capacitor/native project, signing credentials, and Play distribution setup.
+BOE and EUR-Lex are the only automated collectors implemented. CENDOJ and the Tribunal Constitucional are official outbound search links, not synchronized jurisprudence integrations. Other jurisdictions, regional gazettes, company profiles, synchronized alerts, subscriptions, production AI analysis, and native Android packaging are not implemented. Browser notifications are local and run only when the app loads or refreshes; background push delivery is not configured. Sector impact is reported as unavailable unless an official source supplies it. A native Android release additionally needs a Capacitor/native project, signing credentials, and Play distribution setup.

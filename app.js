@@ -1,6 +1,6 @@
 const DATA_URL = new URL("./data/legislation.json", document.baseURI);
 const REQUIRED_FIELDS = ["id", "external_id", "title", "publication_date", "source", "source_url", "sector", "jurisdiction", "document_type", "summary", "verification_status"];
-const VIEW_LABELS = { home: "Inicio", monitor: "Monitor legislativo", saved: "Guardados", compliance: "Cumplimiento", reports: "Informes", settings: "Configuración" };
+const VIEW_LABELS = { home: "Inicio", monitor: "Monitor legislativo", jurisprudence: "Jurisprudencia", saved: "Guardados", compliance: "Cumplimiento", reports: "Informes", settings: "Configuración" };
 const MOBILE_VIEWS = { home: ["Inicio", "TU RADAR LEGISLATIVO"], current: ["Actualidad", "PUBLICACIONES RECIENTES"], search: ["Buscar", "BÚSQUEDA OFICIAL"], saved: ["Guardados", "PUBLICACIONES GUARDADAS"], profile: ["Perfil", "PREFERENCIAS LOCALES"] };
 const state = { feed: { publications: [], sources: [], errors: [], fetched_at: null }, query: "", jurisdiction: "", documentType: "" };
 let mobileView = "home";
@@ -217,7 +217,11 @@ function renderMobile() {
       <div class="publication-list">${recent.length ? recent.map(renderPublication).join("") : `<div class="empty-state">${hasPreferences ? "No hay publicaciones oficiales que coincidan. Los sectores no disponibles no se infieren." : "El catálogo oficial está vacío. No se muestran datos de ejemplo."}</div>`}</div>`;
   } else if (mobileView === "current") {
     content.innerHTML = `${mobileStatus()}<div class="mobile-result-count">${publications.length} publicaciones en el catálogo</div>
-      <div class="publication-list">${publications.length ? publications.map(renderPublication).join("") : '<div class="empty-state">No hay publicaciones disponibles en el catálogo oficial.</div>'}</div>`;
+      <div class="publication-list">${publications.length ? publications.map(renderPublication).join("") : '<div class="empty-state">No hay publicaciones disponibles en el catálogo oficial.</div>'}</div>
+      <section class="mobile-jurisprudence"><div class="mobile-section-title">Jurisprudencia oficial</div><p>Consulta las resoluciones en los buscadores de los organismos judiciales.</p>
+        <a href="https://www.poderjudicial.es/search/" target="_blank" rel="noopener noreferrer"><strong>CENDOJ</strong><span>Buscador de jurisprudencia del Poder Judicial ↗</span></a>
+        <a href="https://hj.tribunalconstitucional.es/" target="_blank" rel="noopener noreferrer"><strong>Tribunal Constitucional</strong><span>Buscador de jurisprudencia constitucional ↗</span></a>
+      </section>`;
   } else if (mobileView === "search") {
     const types = [...new Set(publications.map((item) => item.document_type).filter((type) => type !== "No disponible"))].sort((a, b) => a.localeCompare(b, "es"));
     content.innerHTML = `<div class="mobile-search"><input id="mobile-search" type="search" value="${escapeHtml(state.query)}" placeholder="Titular, identificador o fuente…" autocomplete="off" aria-label="Buscar publicaciones oficiales">

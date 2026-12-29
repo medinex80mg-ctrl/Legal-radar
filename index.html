@@ -21,6 +21,7 @@
       <nav class="primary-nav">
         <button class="nav-item active" data-view="home"><span aria-hidden="true">⌂</span> Inicio</button>
         <button class="nav-item" data-view="monitor"><span aria-hidden="true">◎</span> Monitor legislativo</button>
+        <button class="nav-item" data-view="jurisprudence"><span aria-hidden="true">§</span> Jurisprudencia</button>
         <button class="nav-item" data-view="saved"><span aria-hidden="true">☆</span> Guardados</button>
         <button class="nav-item" data-view="compliance"><span aria-hidden="true">✓</span> Cumplimiento</button>
         <button class="nav-item" data-view="reports"><span aria-hidden="true">▤</span> Informes</button>
@@ -83,6 +84,30 @@
           <div class="results-meta"><span id="results-count">0 publicaciones</span><span>Ordenadas por fecha de publicación</span></div>
           <div id="publication-list" class="publication-list panel"><div class="empty-state">Las publicaciones aparecerán aquí cuando haya datos disponibles.</div></div>
           <p class="disclaimer">El estado “metadatos oficiales verificados” confirma el origen y los metadatos consultados; no verifica el análisis del texto íntegro ni la vigencia consolidada.</p>
+        </section>
+
+        <section class="view" id="view-jurisprudence" aria-labelledby="jurisprudence-title">
+          <div class="page-heading"><div><p class="eyebrow">ESPAÑA · FUENTES JUDICIALES OFICIALES</p><h1 id="jurisprudence-title">Jurisprudencia</h1><p>Consulta resoluciones judiciales y doctrina constitucional en sus buscadores oficiales.</p></div></div>
+          <div class="jurisprudence-notice" role="note"><strong>Consulta directa en la fuente</strong><span>LEXFORUM no copia ni indexa sentencias. Al continuar, se abrirá el buscador oficial para que realices allí la consulta y leas el texto y sus datos de origen.</span></div>
+          <div class="jurisprudence-grid">
+            <article class="panel jurisprudence-card">
+              <div class="court-mark">CENDOJ</div>
+              <p class="eyebrow">CONSEJO GENERAL DEL PODER JUDICIAL</p>
+              <h2>Buscador de jurisprudencia</h2>
+              <p>Accede a resoluciones de los órganos judiciales disponibles en el Centro de Documentación Judicial.</p>
+              <a class="button button-primary" href="https://www.poderjudicial.es/search/" target="_blank" rel="noopener noreferrer">Abrir buscador CENDOJ <span aria-hidden="true">↗</span></a>
+              <small>El buscador y sus filtros pertenecen al Poder Judicial.</small>
+            </article>
+            <article class="panel jurisprudence-card">
+              <div class="court-mark constitutional-mark">TC</div>
+              <p class="eyebrow">TRIBUNAL CONSTITUCIONAL</p>
+              <h2>Buscador de jurisprudencia constitucional</h2>
+              <p>Consulta sentencias, autos y demás resoluciones publicadas por el Tribunal Constitucional.</p>
+              <a class="button button-primary" href="https://hj.tribunalconstitucional.es/" target="_blank" rel="noopener noreferrer">Abrir buscador del TC <span aria-hidden="true">↗</span></a>
+              <small>La consulta y los documentos se sirven desde el portal del Tribunal Constitucional.</small>
+            </article>
+          </div>
+          <p class="disclaimer">Los enlaces conducen a servicios externos oficiales. LEXFORUM no afirma que sus índices estén completos o actualizados ni ofrece aquí interpretación jurídica de las resoluciones.</p>
         </section>
 
         <section class="view" id="view-saved" aria-labelledby="saved-title">

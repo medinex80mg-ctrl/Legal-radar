@@ -348,3 +348,116 @@ body {
     font-size: 24px;
   }
 }
+
+.jurisprudence-notice {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 14px;
+  padding: 15px 17px;
+  border: 1px solid #e2e7ef;
+  border-radius: 12px;
+  background: #fff;
+  color: #647188;
+  font-size: 11px;
+}
+
+.jurisprudence-notice strong {
+  color: #26364e;
+  font-size: 12px;
+}
+
+.jurisprudence-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.jurisprudence-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 245px;
+}
+
+.court-mark {
+  display: grid;
+  place-items: center;
+  min-width: 52px;
+  height: 38px;
+  margin-bottom: 17px;
+  padding: 0 9px;
+  border-radius: 10px;
+  background: #edf2fc;
+  color: #315fbd;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.constitutional-mark {
+  background: #f1eff9;
+  color: #5d548d;
+}
+
+.jurisprudence-card h2 {
+  margin: 2px 0 7px;
+  font-size: 16px;
+}
+
+.jurisprudence-card > p:not(.eyebrow) {
+  max-width: 480px;
+  margin: 0 0 19px;
+  color: #758196;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.jurisprudence-card .button {
+  margin-top: auto;
+}
+
+.jurisprudence-card small {
+  margin-top: 10px;
+  color: #8994a6;
+  font-size: 9px;
+}
+
+.mobile-jurisprudence {
+  margin-top: 20px;
+  padding: 0 12px 12px;
+  border: 1px solid #e6eaf0;
+  border-radius: 12px;
+  background: white;
+}
+
+.mobile-jurisprudence > p {
+  margin: 0 0 9px;
+  color: #778397;
+  font-size: 10px;
+}
+
+.mobile-jurisprudence > a {
+  display: grid;
+  gap: 3px;
+  padding: 11px 0;
+  border-top: 1px solid #edf0f4;
+}
+
+.mobile-jurisprudence > a strong {
+  color: #26364e;
+  font-size: 11px;
+}
+
+.mobile-jurisprudence > a span {
+  color: #315fbd;
+  font-size: 9px;
+}
+
+@media (max-width: 700px) {
+  .jurisprudence-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .jurisprudence-card {
+    min-height: 0;
+  }
+}
