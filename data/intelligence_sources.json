@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "description": "Fuentes RSS configurables. Solo se incorporan entradas con URL original, título y fecha identificable.",
+  "sources": [
+    {
+      "id": "boe-disposiciones-generales",
+      "name": "BOE — Sección I: Disposiciones generales",
+      "kind": "news",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "feed_url": "https://www.boe.es/rss/boe.php?s=1",
+      "enabled": true,
+      "official": true,
+      "notes": "Canal RSS oficial BOE. Es una fuente primaria de disposiciones, no un medio periodístico."
+    },
+    {
+      "id": "boe-tribunal-constitucional",
+      "name": "BOE — Suplemento del Tribunal Constitucional",
+      "kind": "jurisprudence",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "jurisdiction": "España",
+      "sectors": [
+        "constitucional",
+        "general"
+      ],
+      "feed_url": "https://www.boe.es/rss/boe.php?s=5",
+      "enabled": false,
+      "official": true,
+      "notes": "Pendiente de validar el identificador RSS exacto y el contenido del canal antes de activarlo."
+    }
+  ],
+  "jurisprudence_policy": "No extraer ni republicar sentencias de CENDOJ. Mantener enlaces oficiales externos hasta verificar condiciones de reutilización."
+}
