@@ -1,0 +1,54 @@
+
+name: Refresh LEXFORUM intelligence feeds
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: intelligence-feeds
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run existing project tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run intelligence collector tests
+        run: python -m unittest discover -s scripts -p "test_intelligence_feeds.py" -v
+
+      - name: Collect RSS feeds
+        id: collect
+        continue-on-error: true
+        run: python scripts/collect_intelligence_feeds.py
+
+      - name: Commit catalogues
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json data/jurisprudence.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh news and jurisprudence catalogues"
+            git push
+          fi
+
+      - name: Fail if every active source failed
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "All active RSS sources failed. Previous catalogue entries were retained."
+          exit 1
