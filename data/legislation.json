@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-28T07:45:49.124371+00:00",
+  "fetched_at": "2026-12-29T07:38:48.374904+00:00",
   "publications": [
     {
       "id": "eurlex:02019R2072-20301202",
@@ -16,7 +16,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138684+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02006L0112-20300701",
@@ -32,7 +32,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138739+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02013R1308-20300319",
@@ -48,7 +48,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138761+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02011L0016-20300101",
@@ -64,7 +64,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138775+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02022L2561-20291126",
@@ -80,7 +80,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138801+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02018R1724-20291126",
@@ -96,7 +96,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138790+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02015L2302-20290329",
@@ -112,7 +112,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138846+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02019L0904-20290212",
@@ -128,7 +128,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138866+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02012R0978-20290101",
@@ -144,7 +144,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138880+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02012R0965-20281015",
@@ -160,7 +160,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138893+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02014L0032-20281010",
@@ -176,7 +176,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138908+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02020L1828-20280920",
@@ -192,7 +192,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138934+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02019L2161-20280920",
@@ -208,7 +208,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138921+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02013L0011-20280920",
@@ -224,7 +224,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138947+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02009L0102-20280731",
@@ -240,7 +240,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138958+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02014L0059-20280512",
@@ -256,7 +256,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138974+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02011R1178-20280430",
@@ -272,7 +272,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138985+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02025D0165-20280402",
@@ -288,7 +288,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.138996+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02014R0139-20280327",
@@ -304,7 +304,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139008+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02023D0740-20280314",
@@ -320,7 +320,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139019+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02014L0041-20280301",
@@ -336,7 +336,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139046+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02002F0584-20280301",
@@ -352,7 +352,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139033+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02016R1139-20280110",
@@ -368,7 +368,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139069+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02009R1224-20280110",
@@ -384,7 +384,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139058+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02020R1208-20280101",
@@ -400,7 +400,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139095+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02018D1135-20280101",
@@ -416,7 +416,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139156+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02014L0021-20280101",
@@ -432,7 +432,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139120+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02007R0862-20280101",
@@ -448,7 +448,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139107+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02004R0138-20280101",
@@ -464,7 +464,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139083+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02002L0056-20280101",
@@ -480,7 +480,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139132+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:01999R1726-20280101",
@@ -496,7 +496,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139143+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02011R0142-20271119",
@@ -512,7 +512,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139167+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02017R0392-20271103",
@@ -528,7 +528,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139180+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02004R0261-20271023",
@@ -544,7 +544,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139193+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02023D2584-20271013",
@@ -560,7 +560,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139206+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02018R1229-20271011",
@@ -576,7 +576,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139217+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02022D1954-20270813",
@@ -592,7 +592,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139228+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02011L0065-20270813",
@@ -608,7 +608,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139240+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02016R1141-20270807",
@@ -624,7 +624,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139251+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02008R1333-20270427",
@@ -640,7 +640,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139263+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02011L0061-20270416",
@@ -656,7 +656,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139274+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02009L0065-20270416",
@@ -672,7 +672,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139287+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02008R0340-20270205",
@@ -688,7 +688,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139300+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02008R1272-20270201",
@@ -704,7 +704,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139314+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02017R1129-20270130",
@@ -720,7 +720,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139416+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02015R0035-20270130",
@@ -736,7 +736,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139341+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02013L0034-20270130",
@@ -752,7 +752,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139367+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02012R0648-20270130",
@@ -768,7 +768,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139392+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02010R1094-20270130",
@@ -784,7 +784,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139380+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02009L0138-20270130",
@@ -800,7 +800,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139355+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02007L0036-20270130",
@@ -816,7 +816,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139427+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02004L0025-20270130",
@@ -832,7 +832,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139404+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02002L0087-20270130",
@@ -848,7 +848,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139326+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02002L0047-20270130",
@@ -864,7 +864,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139439+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02005R0396-20270129",
@@ -880,7 +880,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139452+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02023D2723-20270123",
@@ -896,7 +896,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139463+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02013L0036-20270111",
@@ -912,7 +912,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139475+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02011R0404-20270111",
@@ -928,7 +928,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139487+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02009R1010-20270110",
@@ -944,7 +944,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139498+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02025R1569-20270101",
@@ -960,7 +960,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139631+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02024D02814-20270101",
@@ -976,7 +976,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139548+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02022R0126-20270101",
@@ -992,7 +992,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139668+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02021O0830-20270101",
@@ -1008,7 +1008,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139596+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02021A0430(01)-20270101",
@@ -1024,7 +1024,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139654+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02019R1122-20270101",
@@ -1040,7 +1040,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139608+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02015R0758-20270101",
@@ -1056,7 +1056,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139560+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02015R0063-20270101",
@@ -1072,7 +1072,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139680+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02013R0575-20270101",
@@ -1088,7 +1088,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139535+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02012R0978-20270101",
@@ -1104,7 +1104,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139643+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02011R0349-20270101",
@@ -1120,7 +1120,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139619+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02008R1272-20270101",
@@ -1136,7 +1136,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139523+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02006L0112-20270101",
@@ -1152,7 +1152,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139573+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02003R1059-20270101",
@@ -1168,7 +1168,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139511+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:01987R2658-20270101",
@@ -1184,7 +1184,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139585+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02022R0918-20261231",
@@ -1200,7 +1200,903 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139695+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27472",
+      "external_id": "BOE-A-2026-27472",
+      "title": "Resolución de 22 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la base de retribución definitiva del operador del sistema eléctrico correspondiente al periodo regulatorio 2026-2028, así como la cuantía de retribución para 2027 y los precios a repercutir a los agentes para su financiación.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27472",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446694+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27471",
+      "external_id": "BOE-A-2026-27471",
+      "title": "Resolución de 23 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establecen los valores de los peajes de acceso a las redes de transporte y distribución de electricidad de aplicación a partir del 1 de enero de 2027.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446684+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27470",
+      "external_id": "BOE-A-2026-27470",
+      "title": "Resolución de 28 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 28 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27470",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446673+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27469",
+      "external_id": "BOE-A-2026-27469",
+      "title": "Resolución de 24 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 24 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27469",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446663+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27468",
+      "external_id": "BOE-A-2026-27468",
+      "title": "Resolución de 20 de noviembre de 2026, de la Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales, por la que se publica el Convenio con la Universidad Complutense de Madrid, para la cooperación educativa.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27468",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446652+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27467",
+      "external_id": "BOE-A-2026-27467",
+      "title": "Resolución de 16 de diciembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se publica el Convenio con la Comunidad Autónoma de Aragón, para la prestación del servicio telefónico de información, atención y asesoramiento jurídico en materia de violencia contra las mujeres.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27467",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446642+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27466",
+      "external_id": "BOE-A-2026-27466",
+      "title": "Resolución de 16 de diciembre de 2026, de la Secretaría General de Investigación, por la que se publica la Adenda al Convenio con la Junta de Extremadura y la Fundación Fundecyt-Parque Científico y Tecnológico de Extremadura, para la colaboración en la creación en Fundecyt de una unidad productiva independiente responsable de la puesta en marcha y explotación inicial de las instalaciones del futuro centro ibérico de investigación en almacenamiento energético.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27466",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446632+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27465",
+      "external_id": "BOE-A-2026-27465",
+      "title": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Instituto de Educación Secundaria Rusadir de Melilla.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27465",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446621+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27464",
+      "external_id": "BOE-A-2026-27464",
+      "title": "Resolución de 15 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se publica el Convenio con el Instituto Social y Formativo de la Seguridad y de las Emergencias, para la realización de acciones conjuntas que faciliten la formación e inserción laboral de los deportistas de alto nivel y alto rendimiento en el marco del Programa de Atención al Deportista.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27464",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446611+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27463",
+      "external_id": "BOE-A-2026-27463",
+      "title": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda de prórroga al Convenio entre el Ayuntamiento de Albacete y la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, para la colaboración en el ámbito de la inserción sociolaboral de las personas en situación de privación de libertad.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27463",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446599+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27462",
+      "external_id": "BOE-A-2026-27462",
+      "title": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Melide, para la incorporación de los Cuerpos de Policía Locales al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27462",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446588+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27461",
+      "external_id": "BOE-A-2026-27461",
+      "title": "Resolución de 17 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría General de Instituciones Penitenciarias y la Federación Impulsa Igualtat Illes Balears, para el cumplimiento de las penas de trabajos en beneficio de la comunidad.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27461",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446577+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27460",
+      "external_id": "BOE-A-2026-27460",
+      "title": "Resolución de 21 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se modifica la de 22 de diciembre de 2021, por la que se aprueban las bases reguladoras en régimen de concurrencia competitiva para la concesión de subvenciones en especie, para la rehabilitación de edificios en el casco histórico de Toledo.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27460",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446565+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27459",
+      "external_id": "BOE-A-2026-27459",
+      "title": "Resolución de 11 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se publica el Convenio con doña Pilar Gordillo Isaza, para la realización de visitas guiadas a inmuebles.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27459",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446555+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27458",
+      "external_id": "BOE-A-2026-27458",
+      "title": "Resolución de 9 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se publica el Convenio con don Daniel Fernández-Cid Tormo, para la realización de visitas guiadas a inmuebles.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27458",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446545+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27457",
+      "external_id": "BOE-A-2026-27457",
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de 21 de diciembre de 2026, de la Sala de Gobierno del Tribunal Supremo, sobre composición y funcionamiento de las Salas y Secciones del Tribunal Supremo y asignación de ponencias para el año judicial 2027.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27457",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446535+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27456",
+      "external_id": "BOE-A-2026-27456",
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de 21 de diciembre de 2026, de la Sala de Gobierno del Tribunal Supremo, sobre composición y funcionamiento de la Sala del artículo 61 de la Ley Orgánica del Poder Judicial para el año 2027.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27456",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446525+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27455",
+      "external_id": "BOE-A-2026-27455",
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de 21 de diciembre de 2026, de la Sala de Gobierno del Tribunal Supremo, sobre composición de la Sección de Admisión de la Sala Tercera del Tribunal Supremo con efectos del día 22 de enero de 2027 y hasta el 22 de julio de 2027.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27455",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446509+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27454",
+      "external_id": "BOE-A-2026-27454",
+      "title": "Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Especialista en Laboratorio.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27454",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446497+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27453",
+      "external_id": "BOE-A-2026-27453",
+      "title": "Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Programador.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27453",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446483+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27452",
+      "external_id": "BOE-A-2026-27452",
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Cieza (Murcia), referente a la convocatoria para proveer varias plazas.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27452",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446472+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27451",
+      "external_id": "BOE-A-2026-27451",
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Badalona (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27451",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446462+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27450",
+      "external_id": "BOE-A-2026-27450",
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Arrigorriaga (Bizkaia), referente a la convocatoria para proveer una plaza.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27450",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446452+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27449",
+      "external_id": "BOE-A-2026-27449",
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Arrigorriaga (Bizkaia), referente a la convocatoria para proveer una plaza.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27449",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446442+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27448",
+      "external_id": "BOE-A-2026-27448",
+      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Vic (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27448",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446430+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27447",
+      "external_id": "BOE-A-2026-27447",
+      "title": "Resolución de 18 de diciembre de 2026, de la Dirección General de Justicia y Autogobierno, de la Consellería de Servicios Sociales y Justicia, por la que se corrigen errores en la de 3 de diciembre de 2026, por la que se convoca concurso de traslado para la provisión de puestos de trabajo genéricos en los Institutos de Medicina Legal y Ciencias Forenses de la Comunitat Valenciana, para el Cuerpo de Médicos Forenses.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27447",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446419+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27446",
+      "external_id": "BOE-A-2026-27446",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Técnicos Comerciales y Economistas del Estado.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27446",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446409+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27445",
+      "external_id": "BOE-A-2026-27445",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo Superior de Inspectores de Seguros del Estado.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27445",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446399+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27444",
+      "external_id": "BOE-A-2026-27444",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convocan procesos selectivos para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Estadísticos del Estado.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27444",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446388+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27443",
+      "external_id": "BOE-A-2026-27443",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Inspectores del SOIVRE.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27443",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446377+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27442",
+      "external_id": "BOE-A-2026-27442",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Ingenieros Técnicos del SOIVRE.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27442",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446367+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27441",
+      "external_id": "BOE-A-2026-27441",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Diplomados en Estadística del Estado.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27441",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446356+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27440",
+      "external_id": "BOE-A-2026-27440",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Diplomados Comerciales del Estado.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27440",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446346+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27439",
+      "external_id": "BOE-A-2026-27439",
+      "title": "Resolución de 14 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo, para ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo Facultativo de Conservadores de Museos, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27439",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446333+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27438",
+      "external_id": "BOE-A-2026-27438",
+      "title": "Resolución de 14 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo Facultativo de Archiveros, Bibliotecarios y Arqueólogos, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27438",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446322+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27437",
+      "external_id": "BOE-A-2026-27437",
+      "title": "Resolución de 21 de diciembre de 2026, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, en el Cuerpo de Ayudantes de Archivos, Bibliotecas y Museos, por el sistema general de acceso libre, promoción interna y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio único para el personal laboral de la Administración General del Estado.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27437",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446312+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27436",
+      "external_id": "BOE-A-2026-27436",
+      "title": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27436",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446298+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27435",
+      "external_id": "BOE-A-2026-27435",
+      "title": "Resolución de 18 de diciembre de 2026, de la Universidad de Málaga, por la que se nombra Profesora Titular de Universidad a doña Cristina Flores Acedo Carmona.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27435",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446286+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27434",
+      "external_id": "BOE-A-2026-27434",
+      "title": "Resolución de 18 de diciembre de 2026, de la Universidad Autónoma de Madrid, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27434",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446275+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27433",
+      "external_id": "BOE-A-2026-27433",
+      "title": "Resolución de 17 de diciembre de 2026, de la Universidad de Murcia, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27433",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446265+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27432",
+      "external_id": "BOE-A-2026-27432",
+      "title": "Resolución de 17 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Profesora Titular de Universidad a doña Carmen María Gálvez Sánchez.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27432",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446254+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27431",
+      "external_id": "BOE-A-2026-27431",
+      "title": "Resolución de 17 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Catedrático de Universidad a don Eloy Ángel Villegas Ruiz.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27431",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446243+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27430",
+      "external_id": "BOE-A-2026-27430",
+      "title": "Resolución de 16 de diciembre de 2026, de la Universidad Politécnica de Cartagena, por la que se nombra Profesor Titular de Universidad a don Eloy Hontoria Hernández.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27430",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446229+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27429",
+      "external_id": "BOE-A-2026-27429",
+      "title": "Resolución de 17 de diciembre de 2026, de la Dirección General de Justicia y Autogobierno, de la Conselleria de Servicios Sociales y Justicia, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 17 de septiembre de 2026, para los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de la Administración de Justicia.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27429",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446201+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27428",
+      "external_id": "BOE-A-2026-27428",
+      "title": "Decreto de 14 de diciembre de 2026, de la Fiscal General del Estado, por el que se nombra Delegada de Derechos Humanos y Memoria Democrática en la Fiscalía de la Comunidad Autónoma del País Vasco a doña María Pilar Giménez Esteban.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27428",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446189+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27427",
+      "external_id": "BOE-A-2026-27427",
+      "title": "Decreto de 30 de noviembre de 2026, de la Fiscal General del Estado, por el que se nombra Fiscal Delegado de Medio Ambiente y Urbanismo de la Fiscalía Provincial de Málaga a don Miguel López Narbona.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27427",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446179+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27426",
+      "external_id": "BOE-A-2026-27426",
+      "title": "Decreto de 30 de noviembre de 2026, de la Fiscal General del Estado, por el que se nombra Fiscal Delegada de Medio Ambiente y Urbanismo de la Fiscalía Provincial de Castellón a doña Raquel Juan Ahís.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27426",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446168+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27425",
+      "external_id": "BOE-A-2026-27425",
+      "title": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 4 de noviembre de 2026.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27425",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446156+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27424",
+      "external_id": "BOE-A-2026-27424",
+      "title": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se resuelve el concurso general, convocado por Resolución de 22 de octubre de 2026.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27424",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446146+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27423",
+      "external_id": "BOE-A-2026-27423",
+      "title": "Ley 9/2026, de 11 de noviembre, de la Abogacía General de la Comunidad de Madrid.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27423",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446132+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27422",
+      "external_id": "BOE-A-2026-27422",
+      "title": "Ley 8/2026, de 4 de noviembre, por la que se modifica la Ley 1/1999, de 12 de marzo, de Ordenación del Turismo de la Comunidad de Madrid.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27422",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446121+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27421",
+      "external_id": "BOE-A-2026-27421",
+      "title": "Ley 16/2026, de 20 de noviembre, de protección de la agricultura profesional directa.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27421",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446109+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27420",
+      "external_id": "BOE-A-2026-27420",
+      "title": "Ley 15/2026, de 6 de noviembre, de actualización de la legislación con relación a los términos empleados para referirse a las personas con discapacidad.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27420",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446096+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27419",
+      "external_id": "BOE-A-2026-27419",
+      "title": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema eléctrico y se establecen diversos costes regulados del sistema eléctrico para el ejercicio 2027.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27419",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446077+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "boe:BOE-A-2026-27418",
+      "external_id": "BOE-A-2026-27418",
+      "title": "Orden HAC/1394/2026, de 17 de diciembre, por la que se aprueban los precios medios de venta aplicables en la gestión del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, Impuesto sobre Sucesiones y Donaciones e Impuesto Especial sobre Determinados Medios de Transporte.",
+      "publication_date": "2026-12-29",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27418",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "España",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:44.446028+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "eurlex:52026XG06302",
+      "external_id": "52026XG06302",
+      "title": "Notice from the Ministry of the Environment and Energy Security of the Italian Republic pursuant to Article 3(2) of Directive 94/22/EC of the European Parliament and of the Council on the conditions for granting and using authorizations for the prospection, exploration and production of hydrocarbons",
+      "publication_date": "2026-12-28",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026XG06302",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "Unión Europea",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:48.374225+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27417",
@@ -1216,7 +2112,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.012011+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27416",
@@ -1232,7 +2128,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011994+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27415",
@@ -1248,7 +2144,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011977+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27414",
@@ -1264,7 +2160,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011960+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27413",
@@ -1280,7 +2176,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011942+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27412",
@@ -1296,7 +2192,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011925+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27411",
@@ -1312,7 +2208,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011907+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27410",
@@ -1328,7 +2224,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011887+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27409",
@@ -1344,7 +2240,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011869+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27408",
@@ -1360,7 +2256,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011850+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27407",
@@ -1376,7 +2272,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011830+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27406",
@@ -1392,7 +2288,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011813+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27405",
@@ -1408,7 +2304,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011794+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27404",
@@ -1424,7 +2320,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011772+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27403",
@@ -1440,7 +2336,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011755+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27402",
@@ -1456,7 +2352,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011737+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27401",
@@ -1472,7 +2368,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011718+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27400",
@@ -1488,7 +2384,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011701+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27399",
@@ -1504,7 +2400,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011683+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27398",
@@ -1520,7 +2416,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011665+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27397",
@@ -1536,7 +2432,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011639+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27396",
@@ -1552,7 +2448,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011621+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27395",
@@ -1568,7 +2464,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011605+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27394",
@@ -1584,7 +2480,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011588+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27393",
@@ -1600,7 +2496,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011571+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27392",
@@ -1616,7 +2512,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011552+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27391",
@@ -1632,7 +2528,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011534+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27390",
@@ -1648,7 +2544,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011517+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27389",
@@ -1664,7 +2560,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011500+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27388",
@@ -1680,7 +2576,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011483+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27387",
@@ -1696,7 +2592,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011462+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27386",
@@ -1712,7 +2608,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011444+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27385",
@@ -1728,7 +2624,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011426+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27384",
@@ -1744,7 +2640,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011409+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27383",
@@ -1760,7 +2656,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011388+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27382",
@@ -1776,7 +2672,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011371+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27381",
@@ -1792,7 +2688,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011353+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27380",
@@ -1808,7 +2704,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011335+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27379",
@@ -1824,7 +2720,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011312+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27378",
@@ -1840,7 +2736,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011294+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27377",
@@ -1856,7 +2752,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011274+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27376",
@@ -1872,7 +2768,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011256+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27375",
@@ -1888,7 +2784,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011239+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27374",
@@ -1904,7 +2800,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011222+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27373",
@@ -1920,7 +2816,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011204+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27372",
@@ -1936,7 +2832,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011186+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27371",
@@ -1952,7 +2848,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011160+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27370",
@@ -1968,7 +2864,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011137+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27369",
@@ -1984,7 +2880,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011065+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27368",
@@ -2000,7 +2896,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011047+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27367",
@@ -2016,7 +2912,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011027+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27366",
@@ -2032,7 +2928,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.011011+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27365",
@@ -2048,7 +2944,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010993+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27364",
@@ -2064,7 +2960,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010976+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27363",
@@ -2080,7 +2976,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010957+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27362",
@@ -2096,7 +2992,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010940+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27361",
@@ -2112,7 +3008,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010923+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27360",
@@ -2128,7 +3024,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010906+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27359",
@@ -2144,7 +3040,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010888+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27358",
@@ -2160,7 +3056,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010868+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27357",
@@ -2176,7 +3072,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010845+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27356",
@@ -2192,7 +3088,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010826+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27355",
@@ -2208,7 +3104,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010808+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27354",
@@ -2224,7 +3120,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010791+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27353",
@@ -2240,7 +3136,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010770+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27352",
@@ -2256,7 +3152,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010751+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27351",
@@ -2272,7 +3168,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010733+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27350",
@@ -2288,7 +3184,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010714+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27349",
@@ -2304,7 +3200,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010696+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27348",
@@ -2320,7 +3216,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010677+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27347",
@@ -2336,7 +3232,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010656+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27346",
@@ -2352,7 +3248,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010639+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27345",
@@ -2368,7 +3264,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010622+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27344",
@@ -2384,7 +3280,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010602+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27343",
@@ -2400,7 +3296,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010585+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27342",
@@ -2416,7 +3312,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010567+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27341",
@@ -2432,7 +3328,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010550+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27340",
@@ -2448,7 +3344,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010533+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27339",
@@ -2464,7 +3360,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010515+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27338",
@@ -2480,7 +3376,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010498+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27337",
@@ -2496,7 +3392,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010480+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27336",
@@ -2512,7 +3408,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010460+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27335",
@@ -2528,7 +3424,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010443+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27334",
@@ -2544,7 +3440,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010425+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27333",
@@ -2560,7 +3456,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010405+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27332",
@@ -2576,7 +3472,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010388+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27331",
@@ -2592,7 +3488,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010371+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27330",
@@ -2608,7 +3504,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010353+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27329",
@@ -2624,7 +3520,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010335+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27328",
@@ -2640,7 +3536,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010317+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27327",
@@ -2656,7 +3552,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010297+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27326",
@@ -2672,7 +3568,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010276+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27325",
@@ -2688,7 +3584,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010258+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27324",
@@ -2704,7 +3600,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010239+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27323",
@@ -2720,7 +3616,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010220+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27322",
@@ -2736,7 +3632,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010199+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27321",
@@ -2752,7 +3648,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010174+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27320",
@@ -2768,7 +3664,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010154+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27319",
@@ -2784,7 +3680,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010132+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27318",
@@ -2800,7 +3696,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010105+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27317",
@@ -2816,7 +3712,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010056+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27316",
@@ -2832,7 +3728,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T07:45:47.010001+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "boe:BOE-A-2026-27314",
@@ -4115,6 +5011,38 @@
       "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
     },
     {
+      "id": "eurlex:C/2026/06433",
+      "external_id": "C/2026/06433",
+      "title": "Euro exchange rates – 24 December 2026",
+      "publication_date": "2026-12-24",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:C/2026/06433",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "Unión Europea",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:48.374252+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "eurlex:C/2026/06432",
+      "external_id": "C/2026/06432",
+      "title": "Euro exchange rates – 23 December 2026",
+      "publication_date": "2026-12-23",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:C/2026/06432",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "Unión Europea",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:48.374312+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
       "id": "eurlex:62026TO0412(01)",
       "external_id": "62026TO0412(01)",
       "title": "Order of the President of the General Court of 23 December 2026.#Microbial Control (Switzerland) GmbH v European Chemicals Agency.#Interim measures – Biocidal products – List of active substances and their suppliers provided for in Article 95 of Regulation (EU) No 528/2012 – Inclusion of a company in the list as an authorised supplier of the active substance 2‑octyl‑2H‑isothiazol‑3‑one (OIT) in product-types 6, 7 and 11 – Application for suspension of operation of a measure – No urgency.#Case T-412/26 R.",
@@ -4128,7 +5056,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139720+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:62026TO0402(01)",
@@ -4144,7 +5072,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139732+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:62026TO0400(01)",
@@ -4160,7 +5088,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139743+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:62026TO0399(01)",
@@ -4176,7 +5104,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139708+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:62026TO0004",
@@ -4192,7 +5120,55 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139757+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "eurlex:52026SC0380",
+      "external_id": "52026SC0380",
+      "title": "COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE EVALUATION of the Commission staff working document accompanying the independent interim evaluation report on the implementation of the Ukraine Facility",
+      "publication_date": "2026-12-21",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0380",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "Unión Europea",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:48.374361+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "eurlex:52026SC0379",
+      "external_id": "52026SC0379",
+      "title": "COMMISSION STAFF WORKING DOCUMENT EVALUATION Commission staff working document accompanying the independent interim evaluation report on the implementation of the Ukraine Facility",
+      "publication_date": "2026-12-21",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0379",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "Unión Europea",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:48.374349+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
+    },
+    {
+      "id": "eurlex:52026SC0378",
+      "external_id": "52026SC0378",
+      "title": "COMMISSION STAFF WORKING DOCUMENT 2026 Strategic Foresight Report Global perspectives",
+      "publication_date": "2026-12-21",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0378",
+      "sector": "No disponible",
+      "related_entity": "No disponible",
+      "jurisdiction": "Unión Europea",
+      "document_type": "No disponible",
+      "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
+      "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
+      "incorporated_at": "2026-12-29T07:38:48.374337+00:00",
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:02021R0404-20261221",
@@ -4208,7 +5184,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139769+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:C/2026/06635",
@@ -4384,7 +5360,7 @@
       "summary": "Metadatos de una publicación oficial. No se ha analizado el texto íntegro ni se ha determinado su impacto empresarial.",
       "verification_status": "Metadatos oficiales verificados; texto íntegro no verificado",
       "incorporated_at": "2026-12-28T03:35:53.139782+00:00",
-      "last_checked_at": "2026-12-28T07:45:46.272351+00:00"
+      "last_checked_at": "2026-12-29T07:38:43.066211+00:00"
     },
     {
       "id": "eurlex:52026M12564",
@@ -4468,6 +5444,677 @@
     }
   ],
   "changes": [
+    {
+      "id": "eurlex:52026SC0380:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "eurlex:52026SC0380",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE EVALUATION of the Commission staff working document accompanying the independent interim evaluation report on the implementation of the Ukraine Facility",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0380",
+      "publication_date": "2026-12-21",
+      "changed_fields": []
+    },
+    {
+      "id": "eurlex:52026SC0379:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "eurlex:52026SC0379",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "COMMISSION STAFF WORKING DOCUMENT EVALUATION Commission staff working document accompanying the independent interim evaluation report on the implementation of the Ukraine Facility",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0379",
+      "publication_date": "2026-12-21",
+      "changed_fields": []
+    },
+    {
+      "id": "eurlex:52026SC0378:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "eurlex:52026SC0378",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "COMMISSION STAFF WORKING DOCUMENT 2026 Strategic Foresight Report Global perspectives",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0378",
+      "publication_date": "2026-12-21",
+      "changed_fields": []
+    },
+    {
+      "id": "eurlex:C/2026/06432:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "eurlex:C/2026/06432",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Euro exchange rates – 23 December 2026",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:C/2026/06432",
+      "publication_date": "2026-12-23",
+      "changed_fields": []
+    },
+    {
+      "id": "eurlex:C/2026/06433:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "eurlex:C/2026/06433",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Euro exchange rates – 24 December 2026",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:C/2026/06433",
+      "publication_date": "2026-12-24",
+      "changed_fields": []
+    },
+    {
+      "id": "eurlex:52026XG06302:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "eurlex:52026XG06302",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Notice from the Ministry of the Environment and Energy Security of the Italian Republic pursuant to Article 3(2) of Directive 94/22/EC of the European Parliament and of the Council on the conditions for granting and using authorizations for the prospection, exploration and production of hydrocarbons",
+      "source": "EUR-Lex / CELLAR",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026XG06302",
+      "publication_date": "2026-12-28",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27472:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27472",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 22 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la base de retribución definitiva del operador del sistema eléctrico correspondiente al periodo regulatorio 2026-2028, así como la cuantía de retribución para 2027 y los precios a repercutir a los agentes para su financiación.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27472",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27471:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27471",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 23 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establecen los valores de los peajes de acceso a las redes de transporte y distribución de electricidad de aplicación a partir del 1 de enero de 2027.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27470:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27470",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 28 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 28 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27470",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27469:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27469",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 24 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 24 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27469",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27468:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27468",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 20 de noviembre de 2026, de la Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales, por la que se publica el Convenio con la Universidad Complutense de Madrid, para la cooperación educativa.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27468",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27467:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27467",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 16 de diciembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se publica el Convenio con la Comunidad Autónoma de Aragón, para la prestación del servicio telefónico de información, atención y asesoramiento jurídico en materia de violencia contra las mujeres.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27467",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27466:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27466",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 16 de diciembre de 2026, de la Secretaría General de Investigación, por la que se publica la Adenda al Convenio con la Junta de Extremadura y la Fundación Fundecyt-Parque Científico y Tecnológico de Extremadura, para la colaboración en la creación en Fundecyt de una unidad productiva independiente responsable de la puesta en marcha y explotación inicial de las instalaciones del futuro centro ibérico de investigación en almacenamiento energético.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27466",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27465:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27465",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Instituto de Educación Secundaria Rusadir de Melilla.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27465",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27464:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27464",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 15 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se publica el Convenio con el Instituto Social y Formativo de la Seguridad y de las Emergencias, para la realización de acciones conjuntas que faciliten la formación e inserción laboral de los deportistas de alto nivel y alto rendimiento en el marco del Programa de Atención al Deportista.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27464",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27463:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27463",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda de prórroga al Convenio entre el Ayuntamiento de Albacete y la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, para la colaboración en el ámbito de la inserción sociolaboral de las personas en situación de privación de libertad.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27463",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27462:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27462",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de Melide, para la incorporación de los Cuerpos de Policía Locales al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27462",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27461:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27461",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 17 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría General de Instituciones Penitenciarias y la Federación Impulsa Igualtat Illes Balears, para el cumplimiento de las penas de trabajos en beneficio de la comunidad.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27461",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27460:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27460",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 21 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se modifica la de 22 de diciembre de 2021, por la que se aprueban las bases reguladoras en régimen de concurrencia competitiva para la concesión de subvenciones en especie, para la rehabilitación de edificios en el casco histórico de Toledo.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27460",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27459:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27459",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 11 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se publica el Convenio con doña Pilar Gordillo Isaza, para la realización de visitas guiadas a inmuebles.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27459",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27458:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27458",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 9 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se publica el Convenio con don Daniel Fernández-Cid Tormo, para la realización de visitas guiadas a inmuebles.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27458",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27457:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27457",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de 21 de diciembre de 2026, de la Sala de Gobierno del Tribunal Supremo, sobre composición y funcionamiento de las Salas y Secciones del Tribunal Supremo y asignación de ponencias para el año judicial 2027.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27457",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27456:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27456",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de 21 de diciembre de 2026, de la Sala de Gobierno del Tribunal Supremo, sobre composición y funcionamiento de la Sala del artículo 61 de la Ley Orgánica del Poder Judicial para el año 2027.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27456",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27455:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27455",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de 21 de diciembre de 2026, de la Sala de Gobierno del Tribunal Supremo, sobre composición de la Sección de Admisión de la Sala Tercera del Tribunal Supremo con efectos del día 22 de enero de 2027 y hasta el 22 de julio de 2027.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27455",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27454:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27454",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Especialista en Laboratorio.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27454",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27453:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27453",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Programador.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27453",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27452:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27452",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Cieza (Murcia), referente a la convocatoria para proveer varias plazas.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27452",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27451:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27451",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Badalona (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27451",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27450:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27450",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Arrigorriaga (Bizkaia), referente a la convocatoria para proveer una plaza.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27450",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27449:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27449",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Arrigorriaga (Bizkaia), referente a la convocatoria para proveer una plaza.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27449",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27448:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27448",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Vic (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27448",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27447:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27447",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 18 de diciembre de 2026, de la Dirección General de Justicia y Autogobierno, de la Consellería de Servicios Sociales y Justicia, por la que se corrigen errores en la de 3 de diciembre de 2026, por la que se convoca concurso de traslado para la provisión de puestos de trabajo genéricos en los Institutos de Medicina Legal y Ciencias Forenses de la Comunitat Valenciana, para el Cuerpo de Médicos Forenses.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27447",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27446:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27446",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Técnicos Comerciales y Economistas del Estado.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27446",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27445:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27445",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo Superior de Inspectores de Seguros del Estado.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27445",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27444:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27444",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convocan procesos selectivos para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Estadísticos del Estado.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27444",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27443:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27443",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Inspectores del SOIVRE.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27443",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27442:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27442",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Ingenieros Técnicos del SOIVRE.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27442",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27441:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27441",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Diplomados en Estadística del Estado.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27441",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27440:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27440",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Diplomados Comerciales del Estado.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27440",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27439:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27439",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 14 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo, para ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo Facultativo de Conservadores de Museos, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27439",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27438:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27438",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 14 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo Facultativo de Archiveros, Bibliotecarios y Arqueólogos, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27438",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27437:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27437",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 21 de diciembre de 2026, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, en el Cuerpo de Ayudantes de Archivos, Bibliotecas y Museos, por el sistema general de acceso libre, promoción interna y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio único para el personal laboral de la Administración General del Estado.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27437",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27436:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27436",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27436",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27435:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27435",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 18 de diciembre de 2026, de la Universidad de Málaga, por la que se nombra Profesora Titular de Universidad a doña Cristina Flores Acedo Carmona.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27435",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27434:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27434",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 18 de diciembre de 2026, de la Universidad Autónoma de Madrid, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27434",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27433:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27433",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 17 de diciembre de 2026, de la Universidad de Murcia, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27433",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27432:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27432",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 17 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Profesora Titular de Universidad a doña Carmen María Gálvez Sánchez.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27432",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27431:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27431",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 17 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Catedrático de Universidad a don Eloy Ángel Villegas Ruiz.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27431",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27430:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27430",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 16 de diciembre de 2026, de la Universidad Politécnica de Cartagena, por la que se nombra Profesor Titular de Universidad a don Eloy Hontoria Hernández.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27430",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27429:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27429",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 17 de diciembre de 2026, de la Dirección General de Justicia y Autogobierno, de la Conselleria de Servicios Sociales y Justicia, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 17 de septiembre de 2026, para los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de la Administración de Justicia.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27429",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27428:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27428",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Decreto de 14 de diciembre de 2026, de la Fiscal General del Estado, por el que se nombra Delegada de Derechos Humanos y Memoria Democrática en la Fiscalía de la Comunidad Autónoma del País Vasco a doña María Pilar Giménez Esteban.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27428",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27427:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27427",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Decreto de 30 de noviembre de 2026, de la Fiscal General del Estado, por el que se nombra Fiscal Delegado de Medio Ambiente y Urbanismo de la Fiscalía Provincial de Málaga a don Miguel López Narbona.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27427",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27426:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27426",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Decreto de 30 de noviembre de 2026, de la Fiscal General del Estado, por el que se nombra Fiscal Delegada de Medio Ambiente y Urbanismo de la Fiscalía Provincial de Castellón a doña Raquel Juan Ahís.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27426",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27425:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27425",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 4 de noviembre de 2026.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27425",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27424:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27424",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se resuelve el concurso general, convocado por Resolución de 22 de octubre de 2026.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27424",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27423:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27423",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Ley 9/2026, de 11 de noviembre, de la Abogacía General de la Comunidad de Madrid.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27423",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27422:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27422",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Ley 8/2026, de 4 de noviembre, por la que se modifica la Ley 1/1999, de 12 de marzo, de Ordenación del Turismo de la Comunidad de Madrid.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27422",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27421:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27421",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Ley 16/2026, de 20 de noviembre, de protección de la agricultura profesional directa.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27421",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27420:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27420",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Ley 15/2026, de 6 de noviembre, de actualización de la legislación con relación a los términos empleados para referirse a las personas con discapacidad.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27420",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27419:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27419",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema eléctrico y se establecen diversos costes regulados del sistema eléctrico para el ejercicio 2027.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27419",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
+    {
+      "id": "boe:BOE-A-2026-27418:2026-12-29T07:38:43.066211+00:00",
+      "publication_id": "boe:BOE-A-2026-27418",
+      "detected_at": "2026-12-29T07:38:43.066211+00:00",
+      "change_type": "publication",
+      "title": "Orden HAC/1394/2026, de 17 de diciembre, por la que se aprueban los precios medios de venta aplicables en la gestión del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, Impuesto sobre Sucesiones y Donaciones e Impuesto Especial sobre Determinados Medios de Transporte.",
+      "source": "Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27418",
+      "publication_date": "2026-12-29",
+      "changed_fields": []
+    },
     {
       "id": "boe:BOE-A-2026-27417:2026-12-28T07:45:46.272351+00:00",
       "publication_id": "boe:BOE-A-2026-27417",
@@ -7545,11 +9192,11 @@
       "url": "https://www.boe.es/datosabiertos/",
       "id": "boe",
       "status": "success",
-      "last_success": "2026-12-28T07:45:46.272351+00:00",
-      "last_attempt_at": "2026-12-28T07:45:46.272351+00:00",
+      "last_success": "2026-12-29T07:38:43.066211+00:00",
+      "last_attempt_at": "2026-12-29T07:38:43.066211+00:00",
       "last_error": null,
-      "records_received": 182,
-      "records_valid": 182
+      "records_received": 157,
+      "records_valid": 157
     },
     {
       "name": "EUR-Lex / CELLAR",
@@ -7557,15 +9204,25 @@
       "url": "https://eur-lex.europa.eu/",
       "id": "eurlex",
       "status": "success",
-      "last_success": "2026-12-28T07:45:46.272351+00:00",
-      "last_attempt_at": "2026-12-28T07:45:46.272351+00:00",
+      "last_success": "2026-12-29T07:38:43.066211+00:00",
+      "last_attempt_at": "2026-12-29T07:38:43.066211+00:00",
       "last_error": null,
-      "records_received": 97,
-      "records_valid": 97
+      "records_received": 88,
+      "records_valid": 88
     }
   ],
   "errors": [],
   "runs": [
+    {
+      "started_at": "2026-12-29T07:38:43.066211+00:00",
+      "finished_at": "2026-12-29T07:38:48.374904+00:00",
+      "status": "success",
+      "records_received": 245,
+      "records_added": 61,
+      "records_modified": 0,
+      "source_errors": 0,
+      "errors": []
+    },
     {
       "started_at": "2026-12-28T07:45:46.272351+00:00",
       "finished_at": "2026-12-28T07:45:49.124371+00:00",
@@ -7597,5 +9254,5 @@
       "errors": []
     }
   ],
-  "last_attempt_at": "2026-12-28T07:45:49.124371+00:00"
+  "last_attempt_at": "2026-12-29T07:38:48.374904+00:00"
 }
