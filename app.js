@@ -4,6 +4,8 @@ const VIEW_LABELS = { home: "Inicio", monitor: "Monitor legislativo", jurisprude
 const MOBILE_VIEWS = { home: ["Inicio", "TU RADAR LEGISLATIVO"], current: ["Actualidad", "PUBLICACIONES RECIENTES"], search: ["Buscar", "BÚSQUEDA OFICIAL"], saved: ["Guardados", "PUBLICACIONES GUARDADAS"], profile: ["Perfil", "PREFERENCIAS LOCALES"] };
 const state = { feed: { publications: [], sources: [], errors: [], fetched_at: null }, query: "", jurisdiction: "", documentType: "" };
 let mobileView = "home";
+let productMode = new URLSearchParams(location.search).get("product") === "app" ? "app" : "web";
+document.body.classList.add(`product-${productMode}`);
 const savedKey = "lexforum.saved.v1";
 const preferenceKey = "lexforum.preferences.v1";
 const seenPublicationsKey = "lexforum.seen-publications.v1";
@@ -35,7 +37,29 @@ function setView(view) {
   document.querySelectorAll(".view").forEach((section) => section.classList.toggle("active", section.id === `view-${view}`));
   document.querySelectorAll("[data-view]").forEach((button) => button.classList.toggle("active", button.dataset.view === view));
   document.getElementById("current-section").textContent = VIEW_LABELS[view];
+  const menu = document.getElementById("mobile-web-menu");
+  menu.hidden = true;
+  document.getElementById("mobile-web-menu-toggle").setAttribute("aria-expanded", "false");
   if (view === "saved") renderSaved();
+}
+
+function setProductMode(mode, updateHistory = true) {
+  if (mode !== "web" && mode !== "app") return;
+  productMode = mode;
+  document.body.classList.toggle("product-app", mode === "app");
+  document.body.classList.toggle("product-web", mode === "web");
+  if (updateHistory) {
+    const url = new URL(location.href);
+    url.searchParams.set("product", mode);
+    history.pushState({ product: mode }, "", `${url.pathname}${url.search}${url.hash}`);
+  }
+  if (mode === "app") renderMobile();
+}
+
+function closeMobileWebMenu() {
+  const menu = document.getElementById("mobile-web-menu");
+  menu.hidden = true;
+  document.getElementById("mobile-web-menu-toggle").setAttribute("aria-expanded", "false");
 }
 
 function validPublication(item) {
@@ -387,7 +411,14 @@ document.getElementById("notification-button").addEventListener("click", async (
   const feedback = document.getElementById("settings-feedback");
   await requestNotifications(feedback, button);
 });
+document.getElementById("mobile-web-menu-toggle").addEventListener("click", (event) => {
+  const menu = document.getElementById("mobile-web-menu");
+  menu.hidden = !menu.hidden;
+  event.currentTarget.setAttribute("aria-expanded", String(!menu.hidden));
+});
 document.addEventListener("click", (event) => {
+  const productSwitch = event.target.closest("[data-product]");
+  if (productSwitch) setProductMode(productSwitch.dataset.product);
   const mobileTab = event.target.closest("[data-mobile-view]");
   if (mobileTab) setMobileView(mobileTab.dataset.mobileView);
   const action = event.target.closest("[data-action]");
@@ -409,6 +440,13 @@ document.addEventListener("click", (event) => {
   const button = event.target.closest("[data-save-id]");
   if (button) toggleSaved(button.dataset.saveId);
 });
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") closeMobileWebMenu();
+});
+window.addEventListener("popstate", () => {
+  const mode = new URLSearchParams(location.search).get("product") === "app" ? "app" : "web";
+  setProductMode(mode, false);
+});
 document.addEventListener("input", (event) => {
   if (event.target.id === "mobile-search") {
     state.query = event.target.value;
@@ -426,6 +464,7 @@ document.addEventListener("change", (event) => {
   }
 });
 applyPreferences();
+document.querySelectorAll("[data-view]").forEach((button) => button.classList.toggle("active", button.dataset.view === "home"));
 if ("Notification" in window && Notification.permission === "granted") {
   const notificationButton = document.getElementById("notification-button");
   notificationButton.disabled = true;

@@ -1,6 +1,6 @@
 # LEXFORUM
 
-LEXFORUM is a static legislative-monitoring application backed by a scheduled collector for BOE and EUR-Lex metadata. Desktop Web and the five-tab mobile App use separate navigation and layouts over the same official catalogue. Records retain source links, official identifiers, incorporation/check timestamps, and explicit verification status; summaries describe metadata only and do not claim to be legal advice or full-text analysis.
+LEXFORUM is a static legislative-monitoring application backed by a scheduled collector for BOE and EUR-Lex metadata. Desktop and mobile browsers open the complete Web workspace, including all modules; its mobile section menu keeps every Web view available. The five-tab App remains a separate experience and can be opened from the mobile Web header or by installing the PWA. Both use the same official catalogue. Records retain source links, official identifiers, incorporation/check timestamps, and explicit verification status; summaries describe metadata only and do not claim to be legal advice or full-text analysis.
 
 ## Run locally
 
@@ -24,7 +24,7 @@ GitHub Actions runs the collector daily and commits changes to the catalogue; th
 
 ## GitHub Pages and PWA
 
-The Pages workflow publishes the repository root. App assets, catalog paths, manifest scope, and service-worker registration are relative, so they work from a project subpath as well as a domain root. Configure GitHub Pages to use GitHub Actions. The service worker caches the application shell and serves the last successful response when a later fetch fails. The mobile experience is a PWA, not a native Android APK. Browser installation and notifications depend on browser support and secure-context hosting; push delivery is not configured.
+The Pages workflow publishes the repository root. App assets, catalog paths, manifest scope, and service-worker registration are relative, so they work from a project subpath as well as a domain root. Configure GitHub Pages to use GitHub Actions. The service worker caches the application shell and serves the last successful response when a later fetch fails. In the mobile browser, Web is the default; the header switches to the independent App experience. Installing the PWA starts in App mode (`?product=app`); App includes a switch back to Web. This PWA is not a native Android APK. Browser installation and notifications depend on browser support and secure-context hosting; push delivery is not configured.
 
 ## Jurisprudencia española
 

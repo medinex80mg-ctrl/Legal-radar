@@ -461,3 +461,231 @@ body {
     min-height: 0;
   }
 }
+
+.mobile-web-header {
+  display: none;
+}
+
+.mobile-app-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mobile-web-app-toggle {
+  min-height: 34px;
+  padding: 0 11px;
+  border: 1px solid #dce2eb;
+  border-radius: 9px;
+  background: white;
+  color: #26364e;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+@media (max-width: 700px) {
+  body.product-web .mobile-product,
+  body.product-app .mobile-web-header {
+    display: none;
+  }
+
+  body.product-web .mobile-web-header {
+    position: sticky;
+    top: 0;
+    z-index: 6;
+    display: flex;
+    min-height: 58px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 12px;
+    border-bottom: 1px solid #e5e9f0;
+    background: #ffffffed;
+    backdrop-filter: blur(16px);
+  }
+
+  .mobile-web-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #172338;
+    font-size: 11px;
+    font-weight: 760;
+    letter-spacing: 0.8px;
+  }
+
+  .mobile-web-brand .brand-mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    background: #14243d;
+    color: white;
+    font-size: 17px;
+  }
+
+  .mobile-web-brand small {
+    display: block;
+    margin-top: 2px;
+    color: #8490a1;
+    font-size: 7px;
+    letter-spacing: 0.9px;
+  }
+
+  .mobile-web-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .mobile-web-menu-toggle {
+    min-height: 34px;
+    padding: 0 9px;
+    border: 1px solid #dce2eb;
+    border-radius: 9px;
+    background: white;
+    color: #26364e;
+    font-size: 10px;
+    font-weight: 650;
+  }
+
+  .mobile-web-menu {
+    position: absolute;
+    top: calc(100% + 1px);
+    right: 10px;
+    left: 10px;
+    z-index: 7;
+    display: grid;
+    gap: 3px;
+    padding: 8px;
+    border: 1px solid #e2e7ef;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 12px 30px #17243b1c;
+  }
+
+  .mobile-web-menu[hidden] {
+    display: none;
+  }
+
+  .mobile-web-link {
+    min-height: 40px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 8px;
+    background: white;
+    color: #43536b;
+    text-align: left;
+    font-size: 12px;
+  }
+
+  .mobile-web-link.active,
+  .mobile-web-link:hover {
+    background: #eff3fa;
+    color: #203b61;
+  }
+
+  body.product-web .sidebar,
+  body.product-web .mobile-nav {
+    display: none;
+  }
+
+  body.product-web .topbar {
+    position: sticky;
+    top: 58px;
+    z-index: 4;
+    display: flex;
+    height: 45px;
+    padding: 0 13px;
+  }
+
+  body.product-web .topbar-right {
+    gap: 7px;
+  }
+
+  body.product-web .source-indicator {
+    max-width: 135px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  body.product-web .workspace {
+    display: block;
+    padding: 17px 13px 32px;
+  }
+
+  body.product-web .welcome {
+    min-height: 172px;
+    padding: 22px 18px;
+    border-radius: 15px;
+  }
+
+  body.product-web .welcome h1 {
+    font-size: 25px;
+    line-height: 1.2;
+  }
+
+  body.product-web .welcome-mark {
+    width: 65px;
+    height: 65px;
+    flex-basis: 65px;
+    border-radius: 20px;
+    font-size: 32px;
+  }
+
+  body.product-web .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body.product-web .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.product-web .source-panel {
+    display: block;
+  }
+
+  body.product-web .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 17px;
+  }
+
+  body.product-web .page-heading h1 {
+    font-size: 22px;
+  }
+
+  body.product-web .filters {
+    flex-direction: column;
+  }
+
+  body.product-web .filters select {
+    width: 100%;
+  }
+
+  body.product-web .search-field {
+    flex: none;
+  }
+
+  body.product-web .sector-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body.product-web .report-info {
+    align-items: flex-start;
+    padding: 17px;
+  }
+
+  body.product-web .empty-explainer {
+    padding: 35px 18px;
+  }
+
+  body.product-app .topbar,
+  body.product-app .workspace {
+    display: none;
+  }
+
+  body.product-app .mobile-product {
+    display: block;
+  }
+}
