@@ -2,266 +2,610 @@
 (() => {
   "use strict";
 
-  const PAGE_SIZE = 30;
-  let activeJurisdiction = "";
-  let activeType = "";
-  let activeQuery = "";
-  let activeSector = "";
+  const PAGE_SIZE = 25;
   let visibleCount = PAGE_SIZE;
-  let selectedPublication = null;
+  let lastSignature = "";
 
-  const escape = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
-    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  const $ = (selector, root = document) => root.querySelector(selector);
+
+  const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
   })[char]);
 
-  const getPublications = () =>
-    Array.isArray(state?.feed?.publications) ? state.feed.publications : [];
+  function publications() {
+    return Array.isArray(state?.feed?.publications)
+      ? state.feed.publications
+      : [];
+  }
 
-  function createExplorer() {
-    if (document.getElementById("lex-explorer")) return;
+  function parseDate(value) {
+    if (!value) return "";
 
-    const modal = document.createElement("section");
-    modal.id = "lex-explorer";
-    modal.className = "lex-explorer";
-    modal.setAttribute("role", "dialog");
-    modal.setAttribute("aria-modal", "true");
-    modal.setAttribute("aria-label", "Explorador de publicaciones oficiales");
+    const text = String(value).trim();
+    let match = text.match(/^(\d{4})-(\d{2})-(\d{2})/);
 
-    modal.innerHTML = `
-      <div class="lex-explorer-window">
-        <header class="lex-explorer-header">
-          <div>
-            <p class="lex-explorer-eyebrow">LEXFORUM · FUENTES OFICIALES</p>
-            <h2>Explorador legislativo</h2>
-            <p class="lex-explorer-subtitle">Consulta y filtra publicaciones del catálogo disponible.</p>
-          </div>
-          <button type="button" class="lex-close" data-lex-close aria-label="Cerrar">×</button>
-        </header>
+    if (match) return `${match[1]}-${match[2]}-${match[3]}`;
 
-        <div class="lex-explorer-filters">
-          <input id="lex-search" type="search" placeholder="Buscar título, tema, identificador o entidad…" autocomplete="off">
-          <select id="lex-jurisdiction">
-            <option value="">Todas las jurisdicciones</option>
-            <option value="España">España · BOE</option>
-            <option value="Unión Europea">Unión Europea · EUR-Lex</option>
-          </select>
-          <select id="lex-type"><option value="">Todos los documentos</option></select>
-          <select id="lex-sector"><option value="">Todos los sectores</option></select>
-        </div>
+    match = text.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+    if (match) return `${match[3]}-${match[2]}-${match[1]}`;
 
-        <div class="lex-explorer-body">
-          <div class="lex-results-column">
-            <div class="lex-results-heading">
-              <strong id="lex-results-count">0 publicaciones</strong>
-              <span>Ordenadas por fecha</span>
-            </div>
-            <div id="lex-results" class="lex-results"></div>
-            <button id="lex-load-more" class="lex-load-more" type="button">Cargar más publicaciones</button>
-          </div>
-          <aside id="lex-detail" class="lex-detail">
-            <div class="lex-detail-empty">
-              <span>§</span>
-              <strong>Selecciona una publicación</strong>
-              <p>La ficha mostrará sus metadatos y el enlace a la fuente original.</p>
-            </div>
-          </aside>
-        </div>
-      </div>
+    const date = new Date(text);
+    if (Number.isNaN(date.getTime())) return "";
+
+    const year = date.getFullYear();
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const day = String(date.getDate()).padStart(2, "0");
+
+    return `${year}-${month}-${day}`;
+  }
+
+  function formatDate(value) {
+    const date = parseDate(value);
+    if (!date) return "Fecha no disponible";
+
+    const [year, month, day] = date.split("-");
+    return `${day}/${month}/${year}`;
+  }
+
+  function getFilters() {
+    return {
+      query: ($("#search-input")?.value || "").trim().toLocaleLowerCase("es"),
+      jurisdiction: $("#jurisdiction-filter")?.value || "",
+      type: $("#type-filter")?.value || "",
+      exact: $("#lex-date-exact")?.value || "",
+      from: $("#lex-date-from")?.value || "",
+      to: $("#lex-date-to")?.value || "",
+      weekday: $("#lex-weekday")?.value || "",
+      sector: $("#lex-sector")?.value || ""
+    };
+  }
+
+  function filteredPublications() {
+    const filters = getFilters();
+
+    return publications()
+      .filter((item) => {
+        const date = parseDate(item.publication_date);
+
+        const searchable = [
+          item.title,
+          item.external_id,
+          item.id,
+          item.source,
+          item.summary,
+          item.sector,
+          item.document_type,
+          item.related_entity,
+          item.jurisdiction
+        ].join(" ").toLocaleLowerCase("es");
+
+        if (filters.query && !searchable.includes(filters.query)) return false;
+        if (filters.jurisdiction && item.jurisdiction !== filters.jurisdiction) return false;
+        if (filters.type && item.document_type !== filters.type) return false;
+        if (filters.sector && item.sector !== filters.sector) return false;
+
+        if ((filters.exact || filters.from || filters.to || filters.weekday) && !date) {
+          return false;
+        }
+
+        if (filters.exact && date !== filters.exact) return false;
+        if (filters.from && date < filters.from) return false;
+        if (filters.to && date > filters.to) return false;
+
+        if (filters.weekday) {
+          const [year, month, day] = date.split("-").map(Number);
+          const dayOfWeek = new Date(year, month - 1, day).getDay();
+          if (String(dayOfWeek) !== filters.weekday) return false;
+        }
+
+        return true;
+      })
+      .sort((a, b) =>
+        parseDate(b.publication_date).localeCompare(parseDate(a.publication_date))
+      );
+  }
+
+  function injectStyles() {
+    if ($("#lex-premium-styles")) return;
+
+    const style = document.createElement("style");
+    style.id = "lex-premium-styles";
+    style.textContent = `
+      #view-monitor .lex-search-intro {
+        margin: 0 0 17px;
+        padding: 21px 23px;
+        border: 1px solid #dfe6f0;
+        border-radius: 16px;
+        background: linear-gradient(120deg,#fff 0%,#f3f6fb 100%);
+      }
+      #view-monitor .lex-search-intro .eyebrow {
+        color: #647b9c;
+        font-size: 9px;
+        letter-spacing: 1.6px;
+        font-weight: 750;
+      }
+      #view-monitor .lex-search-intro h2 {
+        margin: 5px 0;
+        color: #172a46;
+        font-size: 19px;
+        font-weight: 650;
+        letter-spacing: -.5px;
+      }
+      #view-monitor .lex-search-intro p:last-child {
+        margin: 0;
+        color: #77859a;
+        font-size: 11px;
+      }
+      #view-monitor .filters {
+        padding: 15px;
+        border: 1px solid #e1e7f0;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px #182b4608;
+      }
+      #view-monitor .filters .search-field {
+        min-height: 45px;
+        border-color: #dce4ef;
+        border-radius: 10px;
+        background: #fbfcfe;
+      }
+      #view-monitor .filters .search-field input {
+        font-size: 12px;
+      }
+      #view-monitor .filters select {
+        height: 43px;
+        border-color: #dce4ef;
+        border-radius: 9px;
+        background-color: #fbfcfe;
+        color: #40516b;
+        font-size: 11px;
+      }
+      .lex-date-panel {
+        display: grid;
+        grid-template-columns: repeat(4,minmax(0,1fr));
+        gap: 12px;
+        margin: 11px 0 17px;
+        padding: 16px;
+        border: 1px solid #e1e7f0;
+        border-radius: 14px;
+        background: #fff;
+      }
+      .lex-date-heading {
+        grid-column: 1/-1;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+      }
+      .lex-date-heading strong {
+        color: #263a57;
+        font-size: 11px;
+      }
+      .lex-date-heading span {
+        color: #8a96a8;
+        font-size: 9px;
+      }
+      .lex-date-field {
+        display: grid;
+        gap: 6px;
+        min-width: 0;
+      }
+      .lex-date-field label {
+        color: #718098;
+        font-size: 9px;
+        font-weight: 700;
+      }
+      .lex-date-field input,
+      .lex-date-field select {
+        width: 100%;
+        min-width: 0;
+        height: 39px;
+        padding: 0 9px;
+        border: 1px solid #dfe5ed;
+        border-radius: 8px;
+        background: #fbfcfe;
+        color: #34445c;
+        font-size: 10px;
+      }
+      .lex-date-actions {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 10px;
+        grid-column: 1/-1;
+      }
+      .lex-reset {
+        border: 0;
+        background: transparent;
+        color: #526e9b;
+        font-size: 10px;
+        font-weight: 650;
+        padding: 7px;
+      }
+      .lex-results-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 18px 2px 10px;
+      }
+      .lex-results-toolbar strong {
+        color: #263852;
+        font-size: 13px;
+      }
+      .lex-results-toolbar span {
+        color: #8995a7;
+        font-size: 9px;
+      }
+      #publication-list.lex-premium-results {
+        display: grid;
+        gap: 9px;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+      }
+      .lex-publication {
+        padding: 17px 19px;
+        border: 1px solid #e3e8ef;
+        border-radius: 13px;
+        background: #fff;
+        box-shadow: 0 3px 12px #172b4806;
+        transition: border-color .18s, transform .18s, box-shadow .18s;
+      }
+      .lex-publication:hover {
+        border-color: #b9c9df;
+        transform: translateY(-1px);
+        box-shadow: 0 8px 22px #172b4810;
+      }
+      .lex-publication-top {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 6px 12px;
+        margin-bottom: 9px;
+      }
+      .lex-publication-source {
+        color: #526b91;
+        font-size: 9px;
+        font-weight: 750;
+        letter-spacing: .3px;
+      }
+      .lex-publication-date {
+        color: #8793a5;
+        font-size: 9px;
+      }
+      .lex-publication h3 {
+        margin: 0;
+        color: #1d2e48;
+        font-size: 13px;
+        font-weight: 680;
+        line-height: 1.55;
+      }
+      .lex-publication-summary {
+        margin: 8px 0 0;
+        color: #718096;
+        font-size: 10px;
+        line-height: 1.65;
+      }
+      .lex-publication-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 11px;
+      }
+      .lex-publication-tags span {
+        padding: 4px 8px;
+        border: 1px solid #e8edf4;
+        border-radius: 20px;
+        background: #f7f9fc;
+        color: #65758d;
+        font-size: 8px;
+      }
+      .lex-publication-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: 13px;
+        padding-top: 10px;
+        border-top: 1px solid #edf0f4;
+      }
+      .lex-publication-footer a {
+        color: #315fbd;
+        font-size: 9px;
+        font-weight: 700;
+      }
+      .lex-publication-footer button {
+        border: 1px solid #e1e7f0;
+        border-radius: 7px;
+        padding: 5px 9px;
+        background: #fff;
+        color: #62728a;
+        font-size: 9px;
+      }
+      .lex-load-more {
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+        padding: 12px;
+        border: 1px solid #dce4ef;
+        border-radius: 9px;
+        background: #fff;
+        color: #315fbd;
+        font-size: 10px;
+        font-weight: 700;
+      }
+      .lex-empty {
+        padding: 35px 18px;
+        border: 1px dashed #d7e0eb;
+        border-radius: 12px;
+        background: #fff;
+        text-align: center;
+        color: #7d899a;
+        font-size: 11px;
+      }
+      @media(max-width:700px) {
+        #view-monitor .lex-search-intro {
+          padding: 17px;
+          border-radius: 13px;
+        }
+        #view-monitor .lex-search-intro h2 { font-size: 17px; }
+        .lex-date-panel {
+          grid-template-columns: repeat(2,minmax(0,1fr));
+          gap: 11px;
+          padding: 13px;
+        }
+        .lex-date-heading span { display: none; }
+        .lex-publication { padding: 15px; }
+        .lex-publication h3 { font-size: 12px; }
+        .lex-results-toolbar span { display: none; }
+      }
     `;
 
-    document.body.appendChild(modal);
+    document.head.appendChild(style);
+  }
 
-    modal.addEventListener("click", (event) => {
-      if (event.target === modal || event.target.closest("[data-lex-close]")) closeExplorer();
+  function buildInterface() {
+    const monitor = $("#view-monitor");
+    if (!monitor || $("#lex-date-panel")) return;
 
-      const item = event.target.closest("[data-lex-id]");
-      if (item) showDetail(item.dataset.lexId);
+    const heading = monitor.querySelector(".page-heading");
+    const filters = monitor.querySelector(".filters");
+    const list = $("#publication-list");
 
-      if (event.target.id === "lex-load-more") {
+    if (!heading || !filters || !list) return;
+
+    const intro = document.createElement("section");
+    intro.className = "lex-search-intro";
+    intro.innerHTML = `
+      <p class="eyebrow">LEXFORUM INTELLIGENCE</p>
+      <h2>Centro de búsqueda legislativa</h2>
+      <p>Localiza publicaciones oficiales por contenido, jurisdicción, materia y fecha.</p>
+    `;
+    heading.insertAdjacentElement("afterend", intro);
+
+    const sectorOptions = [...new Set(
+      publications().map(item => item.sector).filter(value =>
+        value && value !== "No disponible"
+      )
+    )].sort((a, b) => a.localeCompare(b, "es"));
+
+    const panel = document.createElement("section");
+    panel.className = "lex-date-panel";
+    panel.innerHTML = `
+      <div class="lex-date-heading">
+        <strong>Filtrar por fecha de publicación</strong>
+        <span>Elige un día o delimita un periodo</span>
+      </div>
+      <div class="lex-date-field">
+        <label for="lex-date-exact">DÍA EXACTO</label>
+        <input id="lex-date-exact" type="date">
+      </div>
+      <div class="lex-date-field">
+        <label for="lex-date-from">DESDE</label>
+        <input id="lex-date-from" type="date">
+      </div>
+      <div class="lex-date-field">
+        <label for="lex-date-to">HASTA</label>
+        <input id="lex-date-to" type="date">
+      </div>
+      <div class="lex-date-field">
+        <label for="lex-weekday">DÍA DE LA SEMANA</label>
+        <select id="lex-weekday">
+          <option value="">Cualquier día</option>
+          <option value="1">Lunes</option>
+          <option value="2">Martes</option>
+          <option value="3">Miércoles</option>
+          <option value="4">Jueves</option>
+          <option value="5">Viernes</option>
+          <option value="6">Sábado</option>
+          <option value="0">Domingo</option>
+        </select>
+      </div>
+      <div class="lex-date-field">
+        <label for="lex-sector">SECTOR</label>
+        <select id="lex-sector">
+          <option value="">Todos los sectores</option>
+          ${sectorOptions.map(value =>
+            `<option value="${escapeHTML(value)}">${escapeHTML(value)}</option>`
+          ).join("")}
+        </select>
+      </div>
+      <div class="lex-date-actions">
+        <button type="button" class="lex-reset" id="lex-reset-filters">Limpiar filtros</button>
+      </div>
+    `;
+    filters.insertAdjacentElement("afterend", panel);
+
+    const toolbar = document.createElement("div");
+    toolbar.className = "lex-results-toolbar";
+    toolbar.innerHTML = `
+      <strong id="lex-result-count">Publicaciones</strong>
+      <span>Catálogo oficial · Orden cronológico descendente</span>
+    `;
+    list.insertAdjacentElement("beforebegin", toolbar);
+
+    list.classList.add("lex-premium-results");
+
+    ["lex-date-exact", "lex-date-from", "lex-date-to", "lex-weekday", "lex-sector"]
+      .forEach(id => {
+        $(`#${id}`).addEventListener("change", () => {
+          visibleCount = PAGE_SIZE;
+          render();
+        });
+      });
+
+    $("#lex-reset-filters").addEventListener("click", () => {
+      ["lex-date-exact", "lex-date-from", "lex-date-to", "lex-weekday", "lex-sector"]
+        .forEach(id => { $(`#${id}`).value = ""; });
+
+      $("#search-input").value = "";
+      $("#jurisdiction-filter").value = "";
+      $("#type-filter").value = "";
+
+      if (typeof state !== "undefined") {
+        state.query = "";
+        state.jurisdiction = "";
+        state.documentType = "";
+      }
+
+      visibleCount = PAGE_SIZE;
+      render();
+    });
+
+    list.addEventListener("click", event => {
+      const more = event.target.closest("[data-lex-more]");
+      if (more) {
         visibleCount += PAGE_SIZE;
-        renderResults();
+        render();
       }
     });
 
-    modal.querySelector("#lex-search").addEventListener("input", (event) => {
-      activeQuery = event.target.value.trim().toLocaleLowerCase("es");
+    $("#search-input")?.addEventListener("input", () => {
       visibleCount = PAGE_SIZE;
-      renderResults();
+      render();
     });
 
-    modal.querySelector("#lex-jurisdiction").addEventListener("change", (event) => {
-      activeJurisdiction = event.target.value;
-      visibleCount = PAGE_SIZE;
-      renderResults();
-    });
+    $("#jurisdiction-filter")?.addEventListener("change", render);
+    $("#type-filter")?.addEventListener("change", render);
 
-    modal.querySelector("#lex-type").addEventListener("change", (event) => {
-      activeType = event.target.value;
-      visibleCount = PAGE_SIZE;
-      renderResults();
-    });
-
-    modal.querySelector("#lex-sector").addEventListener("change", (event) => {
-      activeSector = event.target.value;
-      visibleCount = PAGE_SIZE;
-      renderResults();
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") closeExplorer();
-    });
+    injectStyles();
+    render();
   }
 
-  function openExplorer(jurisdiction = "") {
-    createExplorer();
+  function render() {
+    const list = $("#publication-list");
+    if (!list || !$("#lex-date-panel")) return;
 
-    activeJurisdiction = jurisdiction;
-    activeType = "";
-    activeSector = "";
-    activeQuery = "";
-    visibleCount = PAGE_SIZE;
-    selectedPublication = null;
-
-    const modal = document.getElementById("lex-explorer");
-    modal.classList.add("is-open");
-    document.body.classList.add("lex-explorer-open");
-
-    modal.querySelector("#lex-search").value = "";
-    modal.querySelector("#lex-jurisdiction").value = jurisdiction;
-    modal.querySelector("#lex-type").value = "";
-    modal.querySelector("#lex-sector").value = "";
-
-    populateFilters();
-    renderResults();
-
-    modal.querySelector("#lex-search").focus();
-  }
-
-  function closeExplorer() {
-    const modal = document.getElementById("lex-explorer");
-    if (!modal) return;
-    modal.classList.remove("is-open");
-    document.body.classList.remove("lex-explorer-open");
-  }
-
-  function populateFilters() {
-    const publications = getPublications();
-    const types = [...new Set(publications.map(item => item.document_type).filter(Boolean))]
-      .filter(value => value !== "No disponible")
-      .sort((a, b) => a.localeCompare(b, "es"));
-
-    const sectors = [...new Set(publications.map(item => item.sector).filter(Boolean))]
-      .filter(value => value !== "No disponible")
-      .sort((a, b) => a.localeCompare(b, "es"));
-
-    document.getElementById("lex-type").innerHTML =
-      '<option value="">Todos los documentos</option>' +
-      types.map(value => `<option value="${escape(value)}">${escape(value)}</option>`).join("");
-
-    document.getElementById("lex-sector").innerHTML =
-      '<option value="">Todos los sectores</option>' +
-      sectors.map(value => `<option value="${escape(value)}">${escape(value)}</option>`).join("");
-  }
-
-  function getFiltered() {
-    return getPublications()
-      .filter(item => {
-        const searchable = [
-          item.title, item.external_id, item.id, item.source,
-          item.summary, item.sector, item.document_type, item.related_entity
-        ].join(" ").toLocaleLowerCase("es");
-
-        return (!activeQuery || searchable.includes(activeQuery)) &&
-          (!activeJurisdiction || item.jurisdiction === activeJurisdiction) &&
-          (!activeType || item.document_type === activeType) &&
-          (!activeSector || item.sector === activeSector);
-      })
-      .sort((a, b) => String(b.publication_date).localeCompare(String(a.publication_date)));
-  }
-
-  function renderResults() {
-    const all = getFiltered();
+    const all = filteredPublications();
     const visible = all.slice(0, visibleCount);
-    const results = document.getElementById("lex-results");
 
-    document.getElementById("lex-results-count").textContent =
-      `${all.length} ${all.length === 1 ? "publicación" : "publicaciones"}`;
+    $("#lex-result-count").textContent =
+      `${all.length} ${all.length === 1 ? "publicación encontrada" : "publicaciones encontradas"}`;
 
     if (!visible.length) {
-      results.innerHTML = '<div class="lex-no-results">No hay publicaciones que coincidan con esos filtros.</div>';
-    } else {
-      results.innerHTML = visible.map(item => `
-        <button type="button" class="lex-result ${selectedPublication === item.id ? "selected" : ""}" data-lex-id="${escape(item.id)}">
-          <span class="lex-result-top">
-            <span>${escape(item.jurisdiction)} · ${escape(item.source)}</span>
-            <span>${escape(item.publication_date)}</span>
-          </span>
-          <strong>${escape(item.title)}</strong>
-          <span class="lex-result-bottom">
-            ${escape(item.document_type)} · ${escape(item.external_id)}
-          </span>
-        </button>
-      `).join("");
+      list.innerHTML = `
+        <div class="lex-empty">
+          <strong>No hay resultados para esta búsqueda.</strong>
+          <p>Prueba con otras palabras o amplía el periodo de fechas.</p>
+        </div>
+      `;
+      return;
     }
 
-    const more = document.getElementById("lex-load-more");
-    more.hidden = visible.length >= all.length;
-    more.textContent = `Cargar más (${Math.max(0, all.length - visible.length)} restantes)`;
+    list.innerHTML = visible.map(item => {
+      const url = /^https:\/\//i.test(item.source_url || "")
+        ? item.source_url
+        : "";
+
+      return `
+        <article class="lex-publication">
+          <div class="lex-publication-top">
+            <span class="lex-publication-source">
+              ${escapeHTML(item.source || "Fuente oficial")}
+              · ${escapeHTML(item.jurisdiction || "Jurisdicción no disponible")}
+            </span>
+            <time class="lex-publication-date">
+              ${escapeHTML(formatDate(item.publication_date))}
+            </time>
+          </div>
+          <h3>${escapeHTML(item.title || "Título no disponible")}</h3>
+          <p class="lex-publication-summary">
+            ${escapeHTML(item.summary || "No hay resumen disponible en el catálogo.")}
+          </p>
+          <div class="lex-publication-tags">
+            <span>${escapeHTML(item.document_type || "Tipo no disponible")}</span>
+            <span>${escapeHTML(item.external_id || "Sin identificador")}</span>
+            ${item.sector && item.sector !== "No disponible"
+              ? `<span>${escapeHTML(item.sector)}</span>` : ""}
+            <span>${escapeHTML(item.verification_status || "Verificación no disponible")}</span>
+          </div>
+          <div class="lex-publication-footer">
+            ${url
+              ? `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">Consultar fuente original ↗</a>`
+              : `<span>Enlace original no disponible</span>`}
+            <button type="button" data-save-id="${escapeHTML(item.id)}">Guardar</button>
+          </div>
+        </article>
+      `;
+    }).join("");
+
+    if (visible.length < all.length) {
+      list.insertAdjacentHTML("beforeend", `
+        <button class="lex-load-more" type="button" data-lex-more>
+          Cargar más publicaciones (${all.length - visible.length} restantes)
+        </button>
+      `);
+    }
   }
 
-  function showDetail(id) {
-    const item = getPublications().find(publication => publication.id === id);
-    if (!item) return;
+  function watchCatalog() {
+    const list = $("#publication-list");
+    if (!list) return;
 
-    selectedPublication = item.id;
-    renderResults();
+    const observer = new MutationObserver(() => {
+      const signature = publications()
+        .map(item => `${item.id}:${item.publication_date}`)
+        .join("|");
 
-    document.getElementById("lex-detail").innerHTML = `
-      <div class="lex-detail-content">
-        <p class="lex-explorer-eyebrow">FICHA DE PUBLICACIÓN</p>
-        <span class="lex-detail-jurisdiction">${escape(item.jurisdiction)}</span>
-        <h3>${escape(item.title)}</h3>
-        <div class="lex-detail-meta">
-          <div><span>Fecha de publicación</span><strong>${escape(item.publication_date)}</strong></div>
-          <div><span>Fuente</span><strong>${escape(item.source)}</strong></div>
-          <div><span>Tipo de documento</span><strong>${escape(item.document_type)}</strong></div>
-          <div><span>Identificador</span><strong>${escape(item.external_id)}</strong></div>
-          <div><span>Sector indicado</span><strong>${escape(item.sector)}</strong></div>
-          <div><span>Entidad relacionada</span><strong>${escape(item.related_entity || "No disponible")}</strong></div>
-          <div><span>Estado de verificación</span><strong>${escape(item.verification_status)}</strong></div>
-        </div>
-        <section class="lex-detail-summary">
-          <h4>Resumen disponible</h4>
-          <p>${escape(item.summary)}</p>
-        </section>
-        <a class="lex-original-link" href="${escape(item.source_url)}" target="_blank" rel="noopener noreferrer">
-          Consultar publicación original <span aria-hidden="true">↗</span>
-        </a>
-        <p class="lex-detail-note">Consulta siempre el documento original. Esta ficha muestra metadatos del catálogo y no constituye una interpretación jurídica.</p>
-      </div>
-    `;
+      if (signature !== lastSignature) {
+        lastSignature = signature;
+        render();
+      }
+    });
+
+    observer.observe(list, { childList: true, subtree: false });
+
+    lastSignature = publications()
+      .map(item => `${item.id}:${item.publication_date}`)
+      .join("|");
   }
 
-  document.addEventListener("click", (event) => {
+  document.addEventListener("click", event => {
     const card = event.target.closest(".metric-card");
     if (!card) return;
 
     const label = card.querySelector("p")?.textContent?.trim() || "";
+    if (!["Publicaciones oficiales", "España · BOE", "Unión Europea"].includes(label)) return;
 
-    if (label === "Publicaciones oficiales") openExplorer("");
-    if (label === "España · BOE") openExplorer("España");
-    if (label === "Unión Europea") openExplorer("Unión Europea");
+    const monitorButton = document.querySelector('[data-view="monitor"]');
+    if (monitorButton) monitorButton.click();
+
+    if (label === "España · BOE") {
+      $("#jurisdiction-filter").value = "España";
+    } else if (label === "Unión Europea") {
+      $("#jurisdiction-filter").value = "Unión Europea";
+    }
+
+    render();
   });
 
   document.addEventListener("DOMContentLoaded", () => {
-    createExplorer();
-    document.querySelectorAll(".metric-card").forEach(card => {
-      const label = card.querySelector("p")?.textContent?.trim() || "";
-      if (["Publicaciones oficiales", "España · BOE", "Unión Europea"].includes(label)) {
-        card.setAttribute("role", "button");
-        card.setAttribute("tabindex", "0");
-        card.setAttribute("aria-label", `Abrir explorador: ${label}`);
-      }
-    });
+    buildInterface();
+    watchCatalog();
   });
 })();
