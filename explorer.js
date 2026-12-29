@@ -608,4 +608,4 @@
     buildInterface();
     watchCatalog();
   });
-})();
+})(); 
