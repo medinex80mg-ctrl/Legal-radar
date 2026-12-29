@@ -1,7 +1,143 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "items": [],
-  "sources": [],
-  "errors": []
+  "updated_at": "2026-12-29T17:07:10Z",
+  "items": [
+    {
+      "id": "3c7601fa85cdba903beee8dcc571b68ac625caf9481009c78cb3db6cec097357",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Sumario",
+      "date": "2026-12-28T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/boe/dias/2026/12/29/",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "Sumario del diario núm. 322, correspondiente al martes 29 de diciembre de 2026. - Referencia: BOE-S-2026-322 - KBytes: 406",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-29T17:07:10Z"
+    },
+    {
+      "id": "5e77d1fb45c62ee421ed336288c3e084d32ed6c1b8a7c69c8c48f6c807822f32",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema eléctrico y se establecen diversos costes regulados del sistema eléctrico para el ejercicio 2027.",
+      "date": "2026-12-28T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27419",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Sistema eléctrico - Referencia: BOE-A-2026-27419 - KBytes: 301 - Páginas: 9",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-29T17:07:10Z"
+    },
+    {
+      "id": "e1e7e5025d841669e0d3056d25d865a9545a6e57edc44528c09f7513679d57c8",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Orden HAC/1394/2026, de 17 de diciembre, por la que se aprueban los precios medios de venta aplicables en la gestión del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, Impuesto sobre Sucesiones y Donaciones e Impuesto Especial sobre Determinados Medios de Transporte.",
+      "date": "2026-12-28T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27418",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DE HACIENDA - Impuestos - Referencia: BOE-A-2026-27418 - KBytes: 14012 - Páginas: 1499",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-29T17:07:10Z"
+    },
+    {
+      "id": "0a70a18c29795ff605cb419fcde52ee95fe3461be408e0c913b117e1611472d6",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Ley 9/2026, de 11 de noviembre, de la Abogacía General de la Comunidad de Madrid.",
+      "date": "2026-12-28T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27423",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - COMUNIDAD DE MADRID - Abogacía - Referencia: BOE-A-2026-27423 - KBytes: 269 - Páginas: 14",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-29T17:07:10Z"
+    },
+    {
+      "id": "c6123ce5f390f9dd1a3beff6aa634861f59c84b0bf7e10635eefd67d6182b179",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Ley 8/2026, de 4 de noviembre, por la que se modifica la Ley 1/1999, de 12 de marzo, de Ordenación del Turismo de la Comunidad de Madrid.",
+      "date": "2026-12-28T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27422",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - COMUNIDAD DE MADRID - Turismo - Referencia: BOE-A-2026-27422 - KBytes: 272 - Páginas: 14",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-29T17:07:10Z"
+    },
+    {
+      "id": "75664018da2b4e166d19fb11a07f38829ada293a7d5be148b7f2d95024a5aca6",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Ley 16/2026, de 20 de noviembre, de protección de la agricultura profesional directa.",
+      "date": "2026-12-28T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27421",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - COMUNIDAD AUTÓNOMA DE CATALUÑA - Agricultura - Referencia: BOE-A-2026-27421 - KBytes: 219 - Páginas: 5",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-29T17:07:10Z"
+    },
+    {
+      "id": "bbafef5c86c6c3d7f6f1b90c7a7ff3e331ef0633439ce2b8e1febdcf56243cb8",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Ley 15/2026, de 6 de noviembre, de actualización de la legislación con relación a los términos empleados para referirse a las personas con discapacidad.",
+      "date": "2026-12-28T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27420",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - COMUNIDAD AUTÓNOMA DE CATALUÑA - Personas con discapacidad - Referencia: BOE-A-2026-27420 - KBytes: 287 - Páginas: 16",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-29T17:07:10Z"
+    }
+  ],
+  "sources": [
+    {
+      "id": "boe-disposiciones-generales",
+      "name": "BOE — Sección I: Disposiciones generales",
+      "status": "ok",
+      "items_received": 7,
+      "checked_at": "2026-12-29T17:07:10Z"
+    }
+  ],
+  "errors": [],
+  "notice": null
 }
