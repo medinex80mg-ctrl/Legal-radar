@@ -604,8 +604,59 @@
     render();
   });
 
-  document.addEventListener("DOMContentLoaded", () => {
-    buildInterface();
-    watchCatalog();
+
+document.addEventListener("click", event => {
+  const card = event.target.closest(".metric-card");
+  if (!card) return;
+
+  const label = card.querySelector("p")?.textContent?.trim() || "";
+
+  const supported = [
+    "Publicaciones oficiales",
+    "Nuevas · último intento",
+    "Metadatos modificados",
+    "España · BOE",
+    "Unión Europea",
+    "Elementos guardados"
+  ];
+
+  if (!supported.includes(label)) return;
+
+  const monitorButton = document.querySelector('[data-view="monitor"]');
+  if (monitorButton) monitorButton.click();
+
+  const jurisdiction = $("#jurisdiction-filter");
+  const search = $("#search-input");
+
+  if (jurisdiction) jurisdiction.value = "";
+  if (search) search.value = "";
+
+  if (label === "España · BOE" && jurisdiction) {
+    jurisdiction.value = "España";
+  }
+
+  if (label === "Unión Europea" && jurisdiction) {
+    jurisdiction.value = "Unión Europea";
+  }
+
+  if (label === "Nuevas · último intento" ||
+      label === "Metadatos modificados") {
+    const heading = $("#lex-result-count");
+    if (heading) {
+      heading.textContent = label +
+        " · El contador corresponde a la última ejecución. No hay detalle individual disponible.";
+    }
+  }
+
+  if (typeof visibleCount !== "undefined") {
+    visibleCount = PAGE_SIZE;
+  }
+
+  if (typeof render === "function") render();
+
+  document.querySelector("#view-monitor")?.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
   });
-})(); 
+});
+
