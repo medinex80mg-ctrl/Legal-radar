@@ -1,7 +1,133 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T17:07:10Z",
+  "updated_at": "2026-12-30T07:48:09Z",
   "items": [
+    {
+      "id": "290135959b61a81de6266be52febf0c1cdb9faf9793d2117167393ae77f57b26",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Textos enmendados aprobados en París el 15 de noviembre de 2026 del Anexo I, Listas de sustancias y métodos prohibidos, y del Anexo II, Estándar Internacional para Autorizaciones de Uso Terapéutico, de la Convención Internacional contra el dopaje en el deporte, hecha en París el 18 de noviembre de 2005.",
+      "date": "2026-12-29T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27473",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN - Tratados internacionales - Referencia: BOE-A-2026-27473 - KBytes: 608 - Páginas: 35",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-30T07:48:09Z"
+    },
+    {
+      "id": "db944eb5b415c3faed4f1f5665af3101957d3725650da2b6c9aac6496c56295d",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Sumario",
+      "date": "2026-12-29T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/boe/dias/2026/12/30/",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "Sumario del diario núm. 323, correspondiente al miércoles 30 de diciembre de 2026. - Referencia: BOE-S-2026-323 - KBytes: 340",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-30T07:48:09Z"
+    },
+    {
+      "id": "36ca374fa6c83d4acd949c4f9bb31ae05688b6b8a13bfd5817f86415beee1b05",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Resolución de 23 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publica la tarifa de último recurso de gas natural.",
+      "date": "2026-12-29T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27477",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Gas natural. Precios - Referencia: BOE-A-2026-27477 - KBytes: 237 - Páginas: 4",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-30T07:48:09Z"
+    },
+    {
+      "id": "feac9770b5a9d0e8e4cfefd2a9e4d34f11d7a500220c2f99fc892c1aaf6d2f2b",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Resolución de 21 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se aprueba el perfil de consumo y el método de cálculo a efectos de liquidación de energía, aplicables para aquellos puntos de medida tipo 4 y tipo 5 de consumidores que no dispongan de registro horario de consumo, según el Real Decreto 1110/2007, de 24 de agosto, por el que se aprueba el Reglamento Unificado de Puntos de Medida del Sistema Eléctrico, para el año 2027.",
+      "date": "2026-12-29T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27476",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Sistema eléctrico - Referencia: BOE-A-2026-27476 - KBytes: 16334 - Páginas: 242",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-30T07:48:09Z"
+    },
+    {
+      "id": "4200957a67520bc017535ef816d886f062cf16c330d749b370ec2d5989e1ba82",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Real Decreto 1110/2026, de 28 de diciembre, por el que se aprueba el Programa anual 2027 del Plan Estadístico Nacional 2025-2028.",
+      "date": "2026-12-29T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27478",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA - Plan Estadístico Nacional - Referencia: BOE-A-2026-27478 - KBytes: 3469 - Páginas: 318",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-30T07:48:09Z"
+    },
+    {
+      "id": "3f368f433a32c7722534655d4b2d387ca5953c7d8bbb209bc9fd1a5620af75ce",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Orden INT/1397/2026, de 23 de diciembre, por la que se establecen las condiciones de colaboración para la prestación de servicios comunes por los Cuerpos de Policía Local dependientes de municipios limítrofes pertenecientes a la misma Comunidad Autónoma.",
+      "date": "2026-12-29T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27475",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DEL INTERIOR - Cuerpos de Policía Local - Referencia: BOE-A-2026-27475 - KBytes: 215 - Páginas: 5",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-30T07:48:09Z"
+    },
+    {
+      "id": "566e40bfdd8af47b5df01b9ae591c229b05af8fdee0cfc98efeb6b2e845f5304",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Orden HAC/1396/2026, de 23 de diciembre, por la que se modifican la Orden HFP/816/2017, de 28 de agosto, por la que se aprueba el modelo 232 de declaración informativa de operaciones vinculadas y de operaciones y situaciones relacionadas con países o territorios calificados como paraísos fiscales; y la Orden HFP/1430/2021, de 20 de diciembre, por la que se aprueba el modelo 237 «Gravamen especial sobre beneficios no distribuidos por sociedades anónimas cotizadas de inversión en el mercado inmobiliario. Impuesto sobre Sociedades. Autoliquidación» y se determina forma y procedimiento para su presentación.",
+      "date": "2026-12-29T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27474",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DE HACIENDA - Impuestos. Información tributaria - Referencia: BOE-A-2026-27474 - KBytes: 515 - Páginas: 7",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-30T07:48:09Z"
+    },
     {
       "id": "3c7601fa85cdba903beee8dcc571b68ac625caf9481009c78cb3db6cec097357",
       "source_id": "boe-disposiciones-generales",
@@ -135,7 +261,7 @@
       "name": "BOE — Sección I: Disposiciones generales",
       "status": "ok",
       "items_received": 7,
-      "checked_at": "2026-12-29T17:07:10Z"
+      "checked_at": "2026-12-30T07:48:09Z"
     }
   ],
   "errors": [],
