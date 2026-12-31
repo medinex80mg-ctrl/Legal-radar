@@ -1,7 +1,151 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T07:48:09Z",
+  "updated_at": "2026-12-31T07:51:20Z",
   "items": [
+    {
+      "id": "1fdab671bbe436f2a9850721d5584295d3c0b8bb1cb39dcce441290ac2b42d5b",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Sumario",
+      "date": "2026-12-30T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/boe/dias/2026/12/31/",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "Sumario del diario núm. 324, correspondiente al jueves 31 de diciembre de 2026. - Referencia: BOE-S-2026-324 - KBytes: 378",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-31T07:51:20Z"
+    },
+    {
+      "id": "892134bfb402ad5195e4403a2ca0f5c44404d77b7bea67accb622db47e2a6427",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Sentencia de 2 de diciembre de 2026, de la Sala Tercera del Tribunal Supremo, que estima parcialmente el recurso contencioso-administrativo 1/175/2024, interpuesto por la representación de Iberenergia, SAU, contra el Acuerdo del Consejo de Ministros de 27 de diciembre de 2023, por el que se aprueba el 7.º Plan General de Residuos Radiactivos.",
+      "date": "2026-12-30T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27600",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - TRIBUNAL SUPREMO - Sentencias - Referencia: BOE-A-2026-27600 - KBytes: 190 - Páginas: 1",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-31T07:51:20Z"
+    },
+    {
+      "id": "959f0536ee40c81a6a550f16b096ca3b130629669bef7a633320ff153e95a292",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Real Decreto 1108/2026, de 22 de diciembre, por el que se regula la concesión directa por el Servicio Público de Empleo Estatal, O.A., de subvenciones a determinadas corporaciones locales, no incluidas como destinatarias de las subvenciones directas previstas en el Real Decreto 608/2026, de 22 de julio, para financiar la contratación de personas desempleadas en labores de reconstrucción de las zonas dañadas por diversos fenómenos meteorológicos adversos, de especial afectación en municipios de las comunidades autónomas de Andalucía y Extremadura.",
+      "date": "2026-12-30T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27599",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL - Subvenciones - Referencia: BOE-A-2026-27599 - KBytes: 393 - Páginas: 18",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-31T07:51:20Z"
+    },
+    {
+      "id": "dff34af168f5d2a1b324c346b136b12c0f220f84c63b0019716d27f48e85f519",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Orden PJC/1413/2026, de 29 de diciembre, por la que se determina la aplicación del Real Decreto 1617/2007, de 7 de diciembre, por el que se establecen medidas para la mejora de la protección de los puertos y del transporte marítimo, al puerto de Ceuta respecto de las instalaciones que presten servicio a buques de pasaje de clase B dedicados al tráfico nacional.",
+      "date": "2026-12-30T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27598",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Protección portuaria - Referencia: BOE-A-2026-27598 - KBytes: 202 - Páginas: 3",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-31T07:51:20Z"
+    },
+    {
+      "id": "1e3d77eace4ac30cc2ef85c394b05e285536f56e122224d3e241dd98fa2906c8",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Ley Foral 20/2026, de 23 de noviembre, de reconocimiento y reparación de las víctimas del terrorismo.",
+      "date": "2026-12-30T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27603",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - COMUNIDAD FORAL DE NAVARRA - Víctimas del terrorismo - Referencia: BOE-A-2026-27603 - KBytes: 315 - Páginas: 21",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-31T07:51:20Z"
+    },
+    {
+      "id": "c4383c18a854f6efd5a0c0fd925b8b786e97fcdbe22e94ca0de818a5fd5a1a4a",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Ley Foral 19/2026, de 23 de noviembre, por la que se modifica la Ley Foral 14/2007, de 4 de abril, del Patrimonio de Navarra.",
+      "date": "2026-12-30T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27602",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - COMUNIDAD FORAL DE NAVARRA - Patrimonio - Referencia: BOE-A-2026-27602 - KBytes: 190 - Páginas: 1",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-31T07:51:20Z"
+    },
+    {
+      "id": "eedcb775e267d8a9b4e6793fad21d655e2a4bead366e2c3082694596393b7fbd",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Ley Foral 18/2026, de 23 de noviembre, de Industria y de Fomento Empresarial.",
+      "date": "2026-12-30T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27601",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - COMUNIDAD FORAL DE NAVARRA - Industria - Referencia: BOE-A-2026-27601 - KBytes: 631 - Páginas: 71",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-31T07:51:20Z"
+    },
+    {
+      "id": "d6f03c7eee0028b736c7b6fe33c8a05cfa9a002a3668f5d9516453001092a4d1",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Adenda n.º 4 al Convenio de 20 de diciembre de 2022, para la explotación y mantenimiento de la sección internacional de una línea ferroviaria de alta velocidad entre Figueres y Perpiñán, hecho en Madrid y París el 10 de noviembre y 3 de diciembre de 2026.",
+      "date": "2026-12-30T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27597",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN - Acuerdos internacionales administrativos - Referencia: BOE-A-2026-27597 - KBytes: 213 - Páginas: 4",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2026-12-31T07:51:20Z"
+    },
     {
       "id": "290135959b61a81de6266be52febf0c1cdb9faf9793d2117167393ae77f57b26",
       "source_id": "boe-disposiciones-generales",
@@ -260,8 +404,8 @@
       "id": "boe-disposiciones-generales",
       "name": "BOE — Sección I: Disposiciones generales",
       "status": "ok",
-      "items_received": 7,
-      "checked_at": "2026-12-30T07:48:09Z"
+      "items_received": 8,
+      "checked_at": "2026-12-31T07:51:20Z"
     }
   ],
   "errors": [],
