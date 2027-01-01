@@ -1,7 +1,79 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T07:51:20Z",
+  "updated_at": "2027-01-01T07:51:26Z",
   "items": [
+    {
+      "id": "8a20956cfcf5d7307ec2f63a84baed86a4e99d69dfcf8d4393726d77a4b4fbea",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Sumario",
+      "date": "2026-12-31T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/boe/dias/2027/01/01/",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "Sumario del diario núm. 1, correspondiente al viernes 1 de enero de 2027. - Referencia: BOE-S-2027-1 - KBytes: 283",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2027-01-01T07:51:26Z"
+    },
+    {
+      "id": "2c884fc7184dfc342b5c0f6d16a822cd59e7c2ddefcf768903bdacf34406e6c9",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Resolución de 23 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Doctor o Doctora y su inscripción en el Registro de Universidades, Centros y Títulos.",
+      "date": "2026-12-31T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-3",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Títulos académicos - Referencia: BOE-A-2027-3 - KBytes: 199 - Páginas: 3",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2027-01-01T07:51:26Z"
+    },
+    {
+      "id": "61fb532e9c46be45a5be57de7ffd1e121c5981124028d9d2f140a0fa8722c69a",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Máster y su inscripción en el Registro de Universidades, Centros y Títulos.",
+      "date": "2026-12-31T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-2",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Títulos académicos - Referencia: BOE-A-2027-2 - KBytes: 202 - Páginas: 3",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2027-01-01T07:51:26Z"
+    },
+    {
+      "id": "dca4d2e14cab060853cc51bf425861f8d2f5bcd1a753c7defd54567a894d2cb9",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Grado y su inscripción en el Registro de Universidades, Centros y Títulos.",
+      "date": "2026-12-31T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-1",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "I. Disposiciones generales - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Títulos académicos - Referencia: BOE-A-2027-1 - KBytes: 199 - Páginas: 3",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2027-01-01T07:51:26Z"
+    },
     {
       "id": "1fdab671bbe436f2a9850721d5584295d3c0b8bb1cb39dcce441290ac2b42d5b",
       "source_id": "boe-disposiciones-generales",
@@ -404,8 +476,8 @@
       "id": "boe-disposiciones-generales",
       "name": "BOE — Sección I: Disposiciones generales",
       "status": "ok",
-      "items_received": 8,
-      "checked_at": "2026-12-31T07:51:20Z"
+      "items_received": 4,
+      "checked_at": "2027-01-01T07:51:26Z"
     }
   ],
   "errors": [],
