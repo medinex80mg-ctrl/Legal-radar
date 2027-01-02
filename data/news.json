@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T07:51:26Z",
+  "updated_at": "2027-01-02T07:36:06Z",
   "items": [
+    {
+      "id": "09b0d2a1a063f96c1b2cf064fdf845c955e42bcde0728e81b29cbd784285e933",
+      "source_id": "boe-disposiciones-generales",
+      "title": "Sumario",
+      "date": "2027-01-01T23:00:00Z",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "source_url": "https://www.boe.es/boe/dias/2027/01/02/",
+      "jurisdiction": "España",
+      "sectors": [
+        "general",
+        "regulación"
+      ],
+      "summary": "Sumario del diario núm. 2, correspondiente al sábado 2 de enero de 2027. - Referencia: BOE-S-2027-2 - KBytes: 313",
+      "record_type": "news",
+      "official_source": true,
+      "date_status": "dated",
+      "retrieved_at": "2027-01-02T07:36:06Z"
+    },
     {
       "id": "8a20956cfcf5d7307ec2f63a84baed86a4e99d69dfcf8d4393726d77a4b4fbea",
       "source_id": "boe-disposiciones-generales",
@@ -476,8 +494,8 @@
       "id": "boe-disposiciones-generales",
       "name": "BOE — Sección I: Disposiciones generales",
       "status": "ok",
-      "items_received": 4,
-      "checked_at": "2027-01-01T07:51:26Z"
+      "items_received": 1,
+      "checked_at": "2027-01-02T07:36:06Z"
     }
   ],
   "errors": [],
